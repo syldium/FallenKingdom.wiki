@@ -1,14 +1,14 @@
-Ce tutoriel vous guidera pour configurer rapidement et efficacement votre partie de Fallen Kingdom, d'autres pages du wiki seront bientôt crées pour des explications plus complètes sur le plugin.
+Ce tutoriel vous guidera pour configurer rapidement et efficacement votre partie de Fallen Kingdom, d'autres pages du wiki seront bientôt créés pour des explications plus complètes sur le plugin.
 
 ### Création des équipes
 Pour créer une équipe, on utilise la commande `/fk team create <nom>`, vous pouvez la supprimer via la commande `/fk team remove <équipe>`
 
 ### Ajouter les joueurs
-Une fois les équipes crées, il faut ajouter les joueurs, on utilise donc la commande `/fk team addPlayer <joueur> <équipe>`
+Une fois les équipes créées, il faut ajouter les joueurs, on utilise donc la commande `/fk team addPlayer <joueur> <équipe>`
 En cas d'erreur, utilisez la commande `/fk team removePlayer <joueur>` afin de retirer le joueur de son équipe.
 
 ### Créer les bases
-Pour créer la base d'une équipe, il faut avoir préalablement crée l'équipe et connaitre le rayon de la base que vous voulez. Le rayon correspond à la distance entre le centre de la base et le bord de la base. Sur l'exemple ci-dessous, le rayon est de 10.
+Pour créer la base d'une équipe, il faut avoir préalablement créée l'équipe et connaître le rayon de la base que vous voulez. Le rayon correspond à la distance entre le centre de la base et le bord de la base. Sur l'exemple ci-dessous, le rayon est de 10.
 
 ![Base de rayon 10](https://i.imgur.com/soinxZ0m.png)
 
@@ -21,7 +21,7 @@ Vous pouvez modifier la position autant de fois que vous voulez en utilisant cet
 > :warning: Modifier la position d'une base **ne supprime aucun bloc** [En savoir plus](#)
 
 ### Les règles principales
-Ce plugin permet de configurer beaucoup d'options que l'on appellera règles, dont les principales son présentées ci-dessous.
+Ce plugin permet de configurer beaucoup d'options que l'on appellera règles, dont les principales sont présentées ci-dessous.
 
 #### Le FriendlyFire
 Pour activer ou désactiver la possibilité de s'échanger des coups entre coéquipiers, utilisez la commande `/fk rules friendlyFire <true|false>`
@@ -31,16 +31,16 @@ Pour modifier la liste des blocs que n'importe quel joueur peut poser en dehors 
 Par défaut, des creepers chargés apparaissent aléatoirement à la place des creepers normaux, et donnent de la TNT à leur mort.
 Si vous souhaitez désactiver cette fonctionnalité, utilisez la commande `/fk rules chargedCreepers 0 0 0`
 #### Activation du pvp
-Utilisez la commande `/fk rules pvpCap <jour>`. Le pvp sera actif dés le matin du jour indiqué.
+Utilisez la commande `/fk rules pvpCap <jour>`. Le pvp sera actif dès le matin du jour indiqué.
 #### Activation des assauts
-Utilisez la commande `/fk rules tntCap <jour>`. Les assauts seront possibles dés le matin du jour indiqué.
+Utilisez la commande `/fk rules tntCap <jour>`. Les assauts seront possibles dès le matin du jour indiqué.
 #### Ouverture du nether
-Utilisez la commande `/fk rules netherCap<jour>`. Le nether sera ouvert dés le matin du jour indiqué.
+Utilisez la commande `/fk rules netherCap<jour>`. Le nether sera ouvert dès le matin du jour indiqué.
 #### Ouverture de l'end
-Utilisez la commande `/fk rules pvpCap <jour>`. L'End sera ouvert dés le matin du jour indiqué.
+Utilisez la commande `/fk rules pvpCap <jour>`. L'End sera ouvert dès le matin du jour indiqué.
 
 ### Détection des salles des coffres
-Par défaut, le plugin détecte automatiquement les salles des coffres de chacune des équipes aux cours de la partie. Lorsque toute une équipe se trouve dans une salle des coffres, elle en commence la capture. [En savoir plus](#)
+Par défaut, le plugin détecte automatiquement les salles des coffres de chacune des équipes au cours de la partie. Lorsque toute une équipe se trouve dans une salle des coffres, elle en commence la capture. [En savoir plus](#)
 Pour désactiver cette fonctionnalité, utilisez la commande `/fk team chestsRoom enabled false`
 ### Inventaire de départ
 Si vous le souhaitez, vous pouvez définir un inventaire de départ pour tous les joueurs lorsque la partie commence. Pour cela organisez votre inventaire actuel comme celui que vous voulez donner à chaque joueur en début de partie, puis effectuez la commande `/fk game starterInv save`

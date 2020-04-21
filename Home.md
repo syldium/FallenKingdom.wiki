@@ -1,1 +1,1 @@
-test
+Configurer son FK rapidement : [c'est ici](https://github.com/Etrenak/FallenKingdom/wiki/Configurer-son-FK-rapidement)

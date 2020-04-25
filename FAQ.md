@@ -37,3 +37,8 @@ Pour cela il suffit de mettre `enable-permissions: true` dans le fichier FallenK
 Pour ceux qui veulent plus de détails :
 - `fallenkingdom.player` pour les commandes de joueurs (`default: true`)
 - `fallenkingdom.admin` pour celles qui éditent la partie (`default: op`)
+
+
+**Tu as toujours un soucis ? :thinking:**
+
+[Rejoins notre Discord](https://discordapp.com/invite/SmAAFxh)

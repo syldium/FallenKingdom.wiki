@@ -20,7 +20,7 @@ Si vous souhaitez réattribuer une équipe à certains joueurs, vous devez le fa
 
 Le plugin ne considère pas l'équipe comme "éliminée". Pour que tout le monde puisse casser les blocs dans la base d'une équipe qui aurait vu sa salle des coffre capturée et ses joueurs répartis dans d'autres équipes, vous devez utiliser la commande `/fk team remove` qui va supprimer l'équipe et la configuration de sa base.
 
-Si il ne restait plus que 2 équipes, la partie devrait être terminée, cependant le plugin se contente de mettre la partie en pause. C'est donc à vous de [stopper la partie](#) si vous le souhaitez.
+Si il ne restait plus que 2 équipes, la partie devrait être terminée, cependant le plugin se contente de mettre la partie en pause. C'est donc à vous de [stopper la partie](https://github.com/Etrenak/FallenKingdom/wiki/Gestion-de-la-partie#arr%C3%AAter-la-partie) si vous le souhaitez.
 
 ### Arrêter la partie
 Pour arrêter une partie, utilisez la commande `/fk game stop`
@@ -32,7 +32,7 @@ Cependant, le plugin ne modifie pas :
  - La configuration des coffres à crocheter ni leur contenu
 
 ### Réinitialiser les paramètres du plugin
-Lorsque vous réinitialisez les paramètres avec la commande `/fk game reset`, le plugin [stoppe d'abord la partie](#). Après cela, toutes les commandes du plugin qui ont été utilisées perdent leurs effets. C'est à dire que :
+Lorsque vous réinitialisez les paramètres avec la commande `/fk game reset`, le plugin [stoppe d'abord la partie](https://github.com/Etrenak/FallenKingdom/wiki/Gestion-de-la-partie#arr%C3%AAter-la-partie). Après cela, toutes les commandes du plugin qui ont été utilisées perdent leurs effets. C'est à dire que :
  - Toutes les équipes sont supprimées
  - Les règles sont remises à leur valeur par défaut
  - L'inventaire de départ est vidé

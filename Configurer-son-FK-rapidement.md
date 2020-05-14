@@ -1,4 +1,4 @@
-Ce tutoriel vous guidera pour configurer rapidement et efficacement votre partie de Fallen Kingdom, d'autres pages du wiki seront bientôt créés pour des explications plus complètes sur le plugin.
+Ce tutoriel vous guidera pour configurer rapidement et efficacement votre partie de Fallen Kingdom, d'autres pages du wiki sont disponibles pour des explications plus complètes sur le plugin.
 
 ### Création des équipes
 Pour créer une équipe, on utilise la commande `/fk team create <nom>`, vous pouvez la supprimer via la commande `/fk team remove <équipe>`

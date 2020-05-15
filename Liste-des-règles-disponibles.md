@@ -30,20 +30,20 @@ Par défaut : `/fk rules chargedCreepers 10 50 1`
 > La valeur par défaut peut se traduire par : *Un creeper aura 10% de chance de se transformer en creeper chargé, qui a une probabilité de 50% d’abandonner 1 TNT.*
 
 ### ChestLimit
-Cette règle définit l’éloignement maximal que peuvent avoir les coffres posés par les joueurs par rapport au centre de leur base, c’est-à-dire la position du drapeau.  
-Usage : `/fk rules chargedCreepers <taux de spawn> <chance de drop> <nombre de tnts>`  
+Cette règle définit l’éloignement maximal que peuvent avoir les coffres posés par les joueurs par rapport au centre de leur base, c’est-à-dire la position du drapeau. Avec une valeur égale à 0, les coffres peuvent être placés à n'importe quelle hauteur.  
+Usage : `/fk rules chestLimit <distance>`  
 Par défaut : `/fk rules chestLimit 20`
 
 ### DayDuration
-Un cycle jour-nuit dure dans Minecraft 20 min (techniquement *24 000 ticks*). Cette durée est changable en modifiant cette règle.  
-*Usage :* `/fk rules dayDuration <durée en minutes>`  
-*Par défaut :* `/fk rules dayDuration 20` 
+Un cycle jour-nuit dure dans Minecraft 20 min (techniquement *24 000 ticks*). Cette durée est changeable en modifiant cette règle.  
+Usage : `/fk rules dayDuration <durée en minutes>`  
+Par défaut : `/fk rules dayDuration 20` 
 > Note : L’heure du monde impacte directement l’heure dans le FallenKingdom.
 
 ### DeathLimit
-Un joueur peut par défaut, réapparaitre après chaque mort. Cette règle permet de définir un nombre limite de morts à ne pas dépasser pour être éliminé.  
-Usage : `/fk rules dayDuration <durée en minutes>`  
-Par défaut : `/fk rules chestLimit 0`
+Un joueur peut par défaut, réapparaitre après chaque mort. Cette règle permet de définir un nombre limite de morts à ne pas dépasser avant d'être éliminé. Si la valeur est égale à 0, il n'y a pas de limite de mort.  
+Usage : `/fk rules deathLimit <limite>`  
+Par défaut : `/fk rules deathLimit 0`
 > Note : Les joueurs éliminés sont placés en spectateur, mais peuvent tout à fait revenir en survie en changeant manuellement leur mode de jeu avec la commande vanilla `/gamemode survival <pseudo>`
 
 ### DeepPause
@@ -67,7 +67,7 @@ Usage : `/fk rules doPauseAfterDay <true|false>`
 Lorsque sa valeur est à *false*, cette règle empêchera d’entrer dans une base ennemie en se téléportant avec une *ender pearl* ou un chorus. Les entrées dans les bases par les portails du Nether et les téléportations si le joueur est déjà dans la base restent autorisées. Un joueur pourra toujours entrer dans sa propre base en se téléportant.  
 Usage : `/fk rules enderpearlAssault <true|false>`  
 Par défaut : `/fk rules enderpearlAssault true`
-> Note : Cette règle n’est disponible que sur les dernières versions de développement.
+> Note : Cette règle n’est disponible qu'à partir de la version 2.19.0 du plugin.
 
 ### EternalDay
 Une journée dans Minecraft suit un cycle jour-nuit, Soleil-Lune. Grâce à cette règle, vous pouvez garder en continu le soleil.  

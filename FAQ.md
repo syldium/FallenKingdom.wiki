@@ -18,7 +18,7 @@ Voici quelques ressources expliquant comment mettre en place un serveur Minecraf
 
 **Quelles sont les versions de Minecraft où je peux jouer ? :thinking:**
 
-Les versions de Minecraft prises en charge par le plugin sont toutes celles de la **1.8.3** à la **1.15.2** ! Le support de la **1.16.1** est actuellement disponible *uniquement* dans la version de développement.
+Les versions de Minecraft prises en charge par le plugin sont toutes celles de la **1.8.3** à la **1.16.1** !
 > :warning: Le plugin ne supporte pas les Snapshots !
 
 **Comment je place une base ? :thinking:** 

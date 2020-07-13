@@ -37,7 +37,7 @@ Utilisez la commande `/fk rules tntCap <jour>`. Les assauts seront possibles dè
 #### Ouverture du nether
 Utilisez la commande `/fk rules netherCap <jour>`. Le nether sera ouvert dès le matin du jour indiqué.
 #### Ouverture de l'end
-Utilisez la commande `/fk rules pvpCap <jour>`. L'End sera ouvert dès le matin du jour indiqué.
+Utilisez la commande `/fk rules endCap <jour>`. L'End sera ouvert dès le matin du jour indiqué.
 
 ### Détection des salles des coffres
 Par défaut, le plugin détecte automatiquement les salles des coffres de chacune des équipes au cours de la partie. Lorsque toute une équipe se trouve dans une salle des coffres, elle en commence la capture. [En savoir plus](#)

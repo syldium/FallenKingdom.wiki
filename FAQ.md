@@ -1,7 +1,7 @@
 **Comment puis-je installer le plugin ? :thinking:**
 
 Pour installer le plugin c'est très simple !
-À partir de [la page du plugin](https://bit.ly/3dxpGiA), cliquer sur le bouton "Download Now" et placer le *.jar* téléchargé dans le dossier `plugins` situé à la racine de ton serveur !  
+À partir de [la page du plugin](https://bit.ly/3dxpGiA), cliquez sur le bouton "Download Now" et placez le *.jar* téléchargé dans le dossier `plugins` situé à la racine de ton serveur !  
 > :warning: Un serveur basé sur Spigot (comme Spigot/Paper) est nécessaire pour que le plugin fonctionne !
 
 **Comment puis-je créer un serveur Minecraft ? :thinking:**
@@ -9,16 +9,16 @@ Pour installer le plugin c'est très simple !
 Voici quelques ressources expliquant comment mettre en place un serveur Minecraft supportant les plugins :
 - [:fr: Installer un serveur Spigot](https://bit.ly/3dxpzUc)
 - [:gb: Commencer avec un serveur Paper](https://paper.readthedocs.io/en/latest/server/getting-started.html#getting-a-server-jar)
-> Note : Les hébergeurs Minecraft proposent souvent un installateur automatique permettant de créer directement un serveur Spigot ou Paper.
+> :warning: Note : Les hébergeurs Minecraft proposent souvent un installateur automatique permettant de créer directement un serveur Spigot ou Paper.
 
 **Comment puis-je configurer le plugin ? :thinking:**
 
- Configure le plugin à ta guise en utilisant les commandes dans le jeu !
-`/fk help`
+ Configure le plugin à ta guise en utilisant les commandes dans le jeu :
+`/fk help` !
 
 **Quelles sont les versions de Minecraft où je peux jouer ? :thinking:**
 
-Les versions de Minecraft prises en charge par le plugin sont toutes celles de la **1.8.3** à la **1.16.1** !
+Les versions de Minecraft __Java Édition__ prises en charge par le plugin sont toutes celles de la **1.8.3** à la **1.16.2** !
 > :warning: Le plugin ne supporte pas les Snapshots !
 
 **Comment je place une base ? :thinking:** 
@@ -26,7 +26,7 @@ Les versions de Minecraft prises en charge par le plugin sont toutes celles de l
 Pour mettre une base c'est très simple !
 `/fk team setBase <équipe> <rayon> [bloc]`  
 Le rayon de la base correspond à son périmètre divisé par quatre, et `[bloc]` indique quel bloc va entourer votre base (à la place d'utiliser `minecraft:<votre bloc>`, vous pouvez tout simplement mettre le bloc que vous voulez dans votre main quand vous tapez la commande !)
-> :warning: Vous devez être au centre de là où vous voulez définir votre base !
+> :warning: Vous devez être au centre de là où vous voulez définir votre base; le rayon doit être un nombre impair pour que la base ait un centre !
 
 **Quelles sont les couleurs de team prises en charge par le plugin ? :thinking:**
 
@@ -45,4 +45,4 @@ Plus précisément, les permissions sont :
 
 **Tu as toujours un soucis ? :thinking:**
 
-[Rejoins notre Discord](https://discordapp.com/invite/SmAAFxh)
+Rejoins [notre Discord](https://discordapp.com/invite/SmAAFxh)

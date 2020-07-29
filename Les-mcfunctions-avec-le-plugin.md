@@ -74,7 +74,7 @@ Et c'est dans ce dossier `fallenkingdom` que seront stockés toutes nos fonction
 
 Dans ce tutoriel, nous allons utiliser `newday` comme exemple, créez un fichier (dans le dossier `fallenkingdom`) et nommez-le `newday.mcfunction`.
 Pour ouvrir ce type de fichiers, la plupart des logiciels de traitement de texte font l'affaire (bloc-notes, notepad++ etc).
-[Comme dit plus haut](https://github.com/Etrenak/FallenKingdom/wiki/_new#activer-les-fonctions-avec-le-plugin-), la fonction `newday` s'exécutera à chaque nouveau jour.
+[Comme dit plus haut](https://github.com/Etrenak/FallenKingdom/wiki/Les-mcfunctions-avec-le-plugin#activer-les-fonctions-avec-le-plugin-), la fonction `newday` s'exécutera à chaque nouveau jour.
 
 Désormais, ouvrez votre fichier `newday.mcfunction` et écrivez la commande à exécuter sans le `/` (une commande par ligne), dans ce tutoriel nous allons utiliser les commandes `tellraw` & `title`.
 

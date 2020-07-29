@@ -1,5 +1,7 @@
 Bienvenue dans la FAQ du plugin, si vous ne trouvez la réponse à vos questions, cliquez [ici](https://github.com/Etrenak/FallenKingdom/wiki/FAQ#tu-as-toujours-un-soucis--thinking).
 
+Vous pouvez aussi jeter un œil aux [autres pages du wiki](https://github.com/Etrenak/FallenKingdom/wiki) ! 
+
 ### Comment puis-je installer le plugin ? :thinking:
 
 Pour installer le plugin c'est très simple !

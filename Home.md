@@ -1,11 +1,59 @@
-### Le wiki
+## Présentation 📜
+
+Bonjour.
+Voici la présentation du plugin **FallenKingdom** développé par *Etrenak*, *fabulacraft* et *syldium*.
+
+Ce plugin est un plugin FK, autrement dit un plugin pour faire des FallenKingdoms. Un jeu qui a été inventé par *Zelvac* mais a été popularisé principalement grâce à *Siphano* et à *Frigiel* au cours de ces dernières années.
+
+Le plugin supporte toutes les versions de Minecraft __Java Édition__ supérieur à la 1.8.3, néanmoins il est conseillé d'utiliser la dernière version de Minecraft pour avoir accès à de nombreuses fonctionnalités en plus !
+
+**Langues disponibles  :**
+- :fr: Français
+- :gb: Anglais/English (seulement le plugin/only plugin)
+
+
+## Jouer 🎮
+
+__Le plugin est entièrement gratuit, vous pouvez donc jouer avec gratuitement !__
+
+1. [Téléchargez le plugin sur Spigot](https://www.spigotmc.org/resources/fallenkingdom.38878/)
+2. [Installez le sur votre serveur](https://github.com/Etrenak/FallenKingdom/wiki/FAQ#comment-puis-je-installer-le-plugin--thinking)
+3. [Le configurer rapidement](https://github.com/Etrenak/FallenKingdom/wiki/Configurer-son-FK-rapidement)
+4. **Jouer sans limite !**
+
+
+## Guides 📌
+
+Tu souhaites retourner à l'accueil ?
+   ↪ [Retourner à l'Accueil](https://github.com/Etrenak/FallenKingdom/wiki)
+
+Tu souhaites rapidement configurer ton FK ?
+   ↪ [Configure ton FK rapidement](https://github.com/Etrenak/FallenKingdom/wiki/Configurer-son-FK-rapidement)
+
+Tu aimerais savoir quels sont les différentes facettes du plugin configurables ?
+   ↪ [Interagis avec le plugin durant la partie](https://github.com/Etrenak/FallenKingdom/wiki/Gestion-de-la-partie)
+
+Tu souhaites connaître toutes les règles du plugin disponibles ?
+   ↪ [L'explication de toutes les règles du plugin](https://github.com/Etrenak/FallenKingdom/wiki/Liste-des-r%C3%A8gles-disponibles)
+
+Tu souhaites configurer des fonctions Minecraft avec le plugin (1.12+) ?
+   ↪ [Mets en place des fonctions personnalisées](https://github.com/Etrenak/FallenKingdom/wiki/Les-mcfunctions-avec-le-plugin)
+
+Tu as d'autres questions ?
+   ↪ [La FAQ pour répondre à tes questions](https://github.com/Etrenak/FallenKingdom/wiki/FAQ)
+
+
+## Liens externes 🌐
+
+- [Spigot](https://www.spigotmc.org/resources/fallenkingdom.38878/)
+- [GitHub](https://github.com/Etrenak/FallenKingdom)
+- [Discord](https://discord.com/invite/SmAAFxh)
+
+
+#### Différentes page du wiki | Index 🗂️
+- [Home](https://github.com/Etrenak/FallenKingdom/wiki)
 - [Configurer son FK rapidement](https://github.com/Etrenak/FallenKingdom/wiki/Configurer-son-FK-rapidement)
-- [La FAQ pour répondre à tes questions](https://github.com/Etrenak/FallenKingdom/wiki/FAQ)
-- [Comment interagir avec le plugin durant la partie](https://github.com/Etrenak/FallenKingdom/wiki/Gestion-de-la-partie)
-- [L'explication de toutes les règles du plugin](https://github.com/Etrenak/FallenKingdom/wiki/Liste-des-règles-disponibles)
+- [FAQ](https://github.com/Etrenak/FallenKingdom/wiki/FAQ)
+- [Gestion de la partie](https://github.com/Etrenak/FallenKingdom/wiki/Gestion-de-la-partie)
+- [Liste des règles disponibles](https://github.com/Etrenak/FallenKingdom/wiki/Liste-des-règles-disponibles)
 - [Les mcfunctions avec le plugin](https://github.com/Etrenak/FallenKingdom/wiki/Les-mcfunctions-avec-le-plugin)
-
-
-Si tu souhaites télécharger la dernière version du plugin, appuie [ici](https://www.spigotmc.org/resources/fallenkingdom.38878/download?version=335832) et si tu souhaites accéder à la page explicative du plugin sur Spigot, appuie [ici](https://www.spigotmc.org/resources/fallenkingdom.38878/)
-
-Si tu as des questions ou que tu rencontres des problèmes, n'hésites pas à rejoindre notre Discord en cliquant [ici](https://discordapp.com/invite/SmAAFxh) !

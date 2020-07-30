@@ -48,7 +48,7 @@ Plus précisément, les permissions sont :
 
 ### Comment retirer définitivement les tips ? :thinking:
 
-**Sachez qu'avant tout, les `tips` sont automatiquements desactivés au lancement de la partie !**
+**Sachez qu'avant tout, les `tips` sont automatiquement désactivés au lancement de la partie !**
 Pour les désactiver, il faut les retirer de votre fichier de traduction : `./plugins/FallenKingdom/locales/fr.properties`.
 
 Aperçu des lignes 313 à 326 (lignes où sont présent les `tips`) du fichier de traduction `fr.properties` :

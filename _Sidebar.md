@@ -6,6 +6,14 @@
 2. [Installation](https://github.com/Etrenak/FallenKingdom/wiki/FAQ#comment-puis-je-installer-le-plugin--thinking)
 3. [Configuration rapide](https://github.com/Etrenak/FallenKingdom/wiki/Configurer-son-FK-rapidement)
 
+**Guides**
+
+- [Retourner à l'Accueil](https://github.com/Etrenak/FallenKingdom/wiki)
+- [Configure ton FK rapidement](https://github.com/Etrenak/FallenKingdom/wiki/Configurer-son-FK-rapidement)
+- [Interagis avec le plugin durant la partie](https://github.com/Etrenak/FallenKingdom/wiki/Gestion-de-la-partie)
+- [L'explication de toutes les règles du plugin](https://github.com/Etrenak/FallenKingdom/wiki/Liste-des-r%C3%A8gles-disponibles)
+- [Mets en place des fonctions personnalisées](https://github.com/Etrenak/FallenKingdom/wiki/Les-mcfunctions-avec-le-plugin)
+
 **Dépannage**
 
 - [FAQ](https://github.com/Etrenak/FallenKingdom/wiki/FAQ)
@@ -16,4 +24,6 @@
 - Développeurs : Etrenak, fabulacraft & syldium
 - Helpers : Daminos & IkaRio
 
-→ [**Discord**](https://discord.com/invite/SmAAFxh)
+→ [Spigot](https://www.spigotmc.org/resources/fallenkingdom.38878/)
+→ [GitHub](https://github.com/Etrenak/FallenKingdom)
+→ [Discord](https://discord.com/invite/SmAAFxh)

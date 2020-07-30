@@ -19,7 +19,7 @@ __Le plugin est entièrement gratuit, vous pouvez donc jouer avec gratuitement !
 1. [Téléchargez le plugin sur Spigot](https://www.spigotmc.org/resources/fallenkingdom.38878/)
 2. [Installez le sur votre serveur](https://github.com/Etrenak/FallenKingdom/wiki/FAQ#comment-puis-je-installer-le-plugin--thinking)
 3. [Le configurer rapidement](https://github.com/Etrenak/FallenKingdom/wiki/Configurer-son-FK-rapidement)
-4. **Jouer sans limite !**
+4. **Jouez sans limite !**
 
 
 ## Guides 📌

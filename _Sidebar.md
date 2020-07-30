@@ -25,5 +25,7 @@
 - Helpers : Daminos & IkaRio
 
 → [Spigot](https://www.spigotmc.org/resources/fallenkingdom.38878/)
+
 → [GitHub](https://github.com/Etrenak/FallenKingdom)
+
 → [Discord](https://discord.com/invite/SmAAFxh)

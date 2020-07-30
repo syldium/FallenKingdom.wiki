@@ -9,7 +9,7 @@ Le plugin supporte toutes les versions de Minecraft __Java Édition__ supérieur
 
 **Langues disponibles  :**
 - :fr: Français
-- :gb: Anglais/English (seulement le plugin/only plugin)
+- :gb: Anglais/English *(seulement le plugin/only plugin)*
 
 
 ## Jouer 🎮
@@ -25,22 +25,22 @@ __Le plugin est entièrement gratuit, vous pouvez donc jouer avec gratuitement !
 ## Guides 📌
 
 Tu souhaites retourner à l'accueil ?
-   ↪ [Retourner à l'Accueil](https://github.com/Etrenak/FallenKingdom/wiki)
+   → [Retourner à l'Accueil.](https://github.com/Etrenak/FallenKingdom/wiki)
 
 Tu souhaites rapidement configurer ton FK ?
-   ↪ [Configure ton FK rapidement](https://github.com/Etrenak/FallenKingdom/wiki/Configurer-son-FK-rapidement)
+   → [Configure ton FK rapidement !](https://github.com/Etrenak/FallenKingdom/wiki/Configurer-son-FK-rapidement)
 
 Tu aimerais savoir quels sont les différentes facettes du plugin configurables ?
-   ↪ [Interagis avec le plugin durant la partie](https://github.com/Etrenak/FallenKingdom/wiki/Gestion-de-la-partie)
+   → [Interagis avec le plugin durant la partie !](https://github.com/Etrenak/FallenKingdom/wiki/Gestion-de-la-partie)
 
 Tu souhaites connaître toutes les règles du plugin disponibles ?
-   ↪ [L'explication de toutes les règles du plugin](https://github.com/Etrenak/FallenKingdom/wiki/Liste-des-r%C3%A8gles-disponibles)
+   → [L'explication de toutes les règles du plugin !](https://github.com/Etrenak/FallenKingdom/wiki/Liste-des-r%C3%A8gles-disponibles)
 
 Tu souhaites configurer des fonctions Minecraft avec le plugin (1.12+) ?
-   ↪ [Mets en place des fonctions personnalisées](https://github.com/Etrenak/FallenKingdom/wiki/Les-mcfunctions-avec-le-plugin)
+   → [Mets en place des fonctions personnalisées !](https://github.com/Etrenak/FallenKingdom/wiki/Les-mcfunctions-avec-le-plugin)
 
 Tu as d'autres questions ?
-   ↪ [La FAQ pour répondre à tes questions](https://github.com/Etrenak/FallenKingdom/wiki/FAQ)
+   → [La FAQ pour répondre à tes questions !](https://github.com/Etrenak/FallenKingdom/wiki/FAQ)
 
 
 ## Liens externes 🌐

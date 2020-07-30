@@ -1,1 +1,1 @@
-🏠 [Accueil du Wiki](https://github.com/Etrenak/FallenKingdom/wiki) | [Discord](https://discord.com/invite/SmAAFxh)
+🏠 [Accueil du Wiki](https://github.com/Etrenak/FallenKingdom/wiki) | **FallenKingdom**

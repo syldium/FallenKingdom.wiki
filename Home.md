@@ -39,6 +39,9 @@ Tu souhaites connaître toutes les règles du plugin disponibles ?
 Tu souhaites configurer des fonctions Minecraft avec le plugin (1.12+) ?
    → [Mets en place des fonctions personnalisées !](https://github.com/Etrenak/FallenKingdom/wiki/Les-mcfunctions-avec-le-plugin)
 
+Tu souhaites voir un aperçu des différentes commandes du plugin ?
+   → [Obtiens un aperçu des commandes du plugin !](https://github.com/Etrenak/FallenKingdom/wiki/Commandes-du-plugin)
+
 Tu as d'autres questions ?
    → [La FAQ pour répondre à tes questions !](https://github.com/Etrenak/FallenKingdom/wiki/FAQ)
 
@@ -57,3 +60,4 @@ Tu as d'autres questions ?
 - [Gestion de la partie](https://github.com/Etrenak/FallenKingdom/wiki/Gestion-de-la-partie)
 - [Liste des règles disponibles](https://github.com/Etrenak/FallenKingdom/wiki/Liste-des-règles-disponibles)
 - [Les mcfunctions avec le plugin](https://github.com/Etrenak/FallenKingdom/wiki/Les-mcfunctions-avec-le-plugin)
+- [Commandes du plugin](https://github.com/Etrenak/FallenKingdom/wiki/Commandes-du-plugin)

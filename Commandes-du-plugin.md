@@ -69,7 +69,7 @@ __➥ La *blocklist* est la liste de blocs qui peuvent être posés en dehors de
 
 - `/fk chests Add` ------ Le coffre devant vous devient un coffre à crocheter.
 - `/fk chests Remove` --- Le coffre à crocheter devant vous redevient normal.
-- `/fk chests Lock` ----- Vérouille le coffre tant que le joueur n'a pas un succès, en plus du jour d'ouverture.
+- `/fk chests Lock` ----- Verrouille le coffre tant que le joueur n'a pas un succès, en plus du jour d'ouverture.
 - `/fk chests Unlock` --- Retire à un coffre le succès nécessaire pour l'ouvrir.
 - `/fk chests List` ----- Affiche la liste des coffres à crocheter.
 

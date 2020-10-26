@@ -3,9 +3,9 @@ Ce tutoriel vous expliquera comment utiliser les fonctions minecraft avec le plu
 
 ### Une fonction ?
 
-D'abord, qu'est-ce qu'une fonction (ou en anglais function) ?
+D'abord, qu'est-ce qu'une fonction dans (ou en anglais function) ?
 
-Une fonction est une liste de commande qui s'exécute grâce à des déclencheurs (lors de la réalisation d'un progrès par exemple).
+Une fonction est une liste de commande/tâche qui s'exécute grâce à des déclencheurs (lors de la réalisation d'un progrès par exemple).
 
 
 ### Activer les fonctions avec le plugin ?

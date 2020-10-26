@@ -67,7 +67,6 @@ Usage : `/fk rules doPauseAfterDay <true|false>`
 Lorsque sa valeur est à *false*, cette règle empêchera d’entrer dans une base ennemie en se téléportant avec une *ender pearl* ou un chorus. Les entrées dans les bases par les portails du Nether et les téléportations si le joueur est déjà dans la base restent autorisées. Un joueur pourra toujours entrer dans sa propre base en se téléportant.  
 Usage : `/fk rules enderpearlAssault <true|false>`  
 Par défaut : `/fk rules enderpearlAssault true`
-> Note : Cette règle n’est disponible qu'à partir de la version 2.19.0 du plugin.
 
 ### EternalDay
 Une journée dans Minecraft suit un cycle jour-nuit, Soleil-Lune. Grâce à cette règle, vous pouvez garder en continu le soleil.  
@@ -86,8 +85,8 @@ Par défaut : `/fk rules healthBelowName true`
 > Note : Si un joueur n’a reçu aucun dégât, il sera affiché “0”. Il s’agit d’un bug de Minecraft qui a besoin d’initialiser la valeur.
 
 ### PlaceBlockInCave
-En plus de la règle *allowBlock* qui autorise la pose de certains blocs en dehors de sa base, cette règle autorise de poser tous les blocs sauf celui de TNT si le joueur se situe en caverne. Le plugin détecte si le joueur est en caverne lorsqu’il a au minimum le nombre de blocs appartenant aux cavernes* définis au-dessus de lui.  
-Usage : `/fk rules placeBlockInCave <true|false> [nombre de blocs appartenant aux grottes minimums]`  
+En plus de la règle *allowBlock* qui autorise la pose de certains blocs en dehors de sa base, cette règle autorise de poser tous les blocs sauf celui de TNT si le joueur se situe en caverne. Le plugin détecte si le joueur est en caverne lorsqu’il a au minimum le nombre défini de blocs appartenant aux cavernes* au-dessus de lui.  
+Usage : `/fk rules placeBlockInCave <true|false> [nombre minimum de blocs appartenant aux grottes]`  
 Par défaut : `/fk rules placeBlockInCave false 3`
 > *roche, andésite, diorite, granite
 

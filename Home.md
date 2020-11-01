@@ -10,6 +10,7 @@ Le plugin supporte toutes les versions de Minecraft __Java Édition__ supérieur
 **Langues disponibles  :**
 - :fr: Français
 - :gb: Anglais/English *(seulement le plugin/only plugin)*
+- :de: Allemand/Deutsch *(seulement le plugin/nur das plugin)*
 
 
 ## Jouer 🎮

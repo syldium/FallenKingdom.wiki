@@ -16,6 +16,10 @@ Le plugin supporte toutes les versions de Minecraft __Java Édition__ supérieur
 
 ⚠️ :de: _Bitte beachten Sie, dass das Wiki nicht ins Deutsche übersetzt ist und daher nur auf Französisch zur Verfügung steht. Wenn Sie jedoch Fragen haben, können Sie sich gerne auf [unserem Discord-Server](https://discord.com/invite/SmAAFxh) beitreten._
 
+**License :**
+Ce plugin est mis à disposition selon les termes de la [Licence Creative Commons Attribution - Pas d'Utilisation Commerciale - Pas de Modification 4.0 International](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+
+
 
 ## Jouer 🎮
 

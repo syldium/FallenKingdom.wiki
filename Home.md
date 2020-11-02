@@ -9,8 +9,12 @@ Le plugin supporte toutes les versions de Minecraft __Java Édition__ supérieur
 
 **Langues disponibles  :**
 - :fr: Français
-- :gb: Anglais/English *(seulement le plugin/only plugin)*
-- :de: Allemand/Deutsch *(seulement le plugin/nur das plugin)*
+- :gb: Anglais/English
+- :de: Allemand/Deutsch
+
+⚠️ :gb: _Please note that the wiki is not translated into English and is therefore only available in French. Nevertheless, support in English is available on [our Discord server](https://discord.com/invite/SmAAFxh) for any questions._
+
+⚠️ :de: _Bitte beachten Sie, dass das Wiki nicht ins Deutsche übersetzt ist und daher nur auf Französisch zur Verfügung steht. Dennoch steht auf [unserem Discord-Server](https://discord.com/invite/SmAAFxh) ein deutscher Support für Fragen zur Verfügung._
 
 
 ## Jouer 🎮

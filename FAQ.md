@@ -32,8 +32,8 @@ Pour mettre une base c'est très simple !
 
 *La valeur `[bloc]` est facultative, elle permet seulement de définir un début de contour autour de la base avec le bloc de votre choix (comme de la pierre taillée `minecraft:cobblestone`)*
 
-Le radius (ou rayon en français) de la base est le nombre de blocs entre le centre de la base et un de ses cotés (pour le trouver : coté de la base divisé par 2 moins 0,5 ; donc si votre base fait du 21*21 il faudra faire : `21 ÷ 2 - 0,5` ce qui donne 10. Donc si votre base fait du 21 sur 21 le radius sera égal à 10 !). La valeur `[bloc]` indique quel bloc va entourer votre base (à la place d'utiliser `minecraft:<votre bloc>`, vous pouvez tout simplement mettre le bloc que vous voulez dans votre main quand vous tapez la commande !)
-> :warning: Vous devez être au centre de là où vous voulez définir votre base; les dimensions de votre base doivent être un nombre impair pour que la base ait un centre (exemple : ~~20\*20~~ → 21*21) !
+Le radius (ou rayon en français) de la base est le nombre de blocs entre le centre de la base et un de ses cotés (pour le trouver : coté de la base divisé par 2 moins 0,5 ; donc si votre base fait du 21×21 il faudra faire : `21 ÷ 2 - 0,5` ce qui donne 10. Donc si votre base fait du 21 sur 21 le radius sera égal à 10 !). La valeur `[bloc]` indique quel bloc va entourer votre base (à la place d'utiliser `minecraft:<votre bloc>`, vous pouvez tout simplement mettre le bloc que vous voulez dans votre main quand vous tapez la commande !)
+> :warning: Vous devez être au centre de là où vous voulez définir votre base; les dimensions de votre base doivent être un nombre impair pour que la base ait un centre (exemple : ~~20×20~~ → 21×21) !
 
 ### Quelles sont les couleurs d'équipes prises en charge par le plugin ? :thinking:
 

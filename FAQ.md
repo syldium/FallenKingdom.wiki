@@ -6,7 +6,7 @@ Vous pouvez aussi jeter un œil aux [autres pages du wiki](https://github.com/Et
 
 Pour installer le plugin c'est très simple !
 À partir de [la page du plugin](https://bit.ly/3dxpGiA), cliquez sur le bouton "Download Now" et placez le *.jar* téléchargé dans le dossier `plugins` situé à la racine de ton serveur !  
-> :warning: Un serveur basé sur Spigot (comme Spigot/Paper) est nécessaire pour que le plugin fonctionne ! ; Souvent, les hébergeurs proposent une installation automatique des plugins, il faut donc chercher `FallenKingdom` dans la barre de recherche et installer la dernière version !
+> :warning: Un serveur basé sur Spigot (comme Spigot/Paper) est nécessaire pour que le plugin fonctionne ! Souvent, les hébergeurs proposent une installation automatique des plugins, il faut donc chercher `FallenKingdom` dans la barre de recherche et installer la dernière version !
 
 ### Comment puis-je créer un serveur Minecraft ? :thinking:
 

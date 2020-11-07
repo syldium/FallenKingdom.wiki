@@ -24,6 +24,7 @@
 **Crédits**
 
 - Développeurs : Etrenak, fabulacraft & syldium
+- Contributeur : Blendman974
 - Helpers : Daminos & IkaRio
 
 → [Spigot](https://www.spigotmc.org/resources/fallenkingdom.38878/)

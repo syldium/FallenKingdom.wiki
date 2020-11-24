@@ -18,10 +18,15 @@ De A à Z
 --------
 
 ### AllowBlock
-Cette règle contient la liste de blocs que les joueurs pourront placer à l’extérieur des bases. Cette liste n’a pas d’influence si le joueur est dans une base adverse. Dans sa propre base, il peut poser n’importe quel bloc.  
+Cette règle contient la liste de blocs que les joueurs pourront placer à l’extérieur des bases. Dans sa propre base, il peut poser n’importe quel bloc.  
 Usage : `/fk rules allowBlock [nom]`  
 Par défaut : feu, pancartes, torches, torches de redstone
 > :warning: Le bloc de TNT n’a pas besoin d’être ajouté à cette liste ! Il sera autorisé à partir du jour du *tntCap*. Les vérifications à propos du bloc de TNT sont prioritaires à *allowBlock* dans l’exécution et l’ignoreront.
+
+### CaptureRate
+Le taux de joueurs d'une équipe nécessaire pour démarrer une capture d'une salle des coffres est définit par cette règle. Si par exemple, la valeur de la règle est égale à 33% et il y a 3 joueurs par équipe, alors il suffit d'un seul joueur pour commencer une capture. Noter que cette règle fait partie du système de gestion automatique des coffres, accessible avec la commande `/fk team chestsRoom`.  
+Usage : `/fk rules captureRate <pourcentage>`  
+Par défaut : `/fk rules captureRate 100` 
 
 ### ChargedCreepers
 Une des spécificités du mode de jeu FallenKingdom est de rendre l’apparition des creepers électrifiés (ou chargés) naturelle, qui peuvent abandonner à leur mort de la TNT.  
@@ -77,6 +82,11 @@ Par défaut : `/fk rules eternalDay false`
 Le *Friendly Fire* définit si un joueur peut occasionner des dégâts à ses coéquipiers.  
 Usage : `/fk rules friendlyFire <true|false>`  
 Par défaut : `/fk rules friendlyFire true`
+
+### GlobalChatPrefix
+Le plugin permet de différencer deux chat : un réservé à l'équipe et un autre global. Cette règle définit le caractère de début de message pour passer au chat global, ou si elle n'est pas définie, le chat d'équipe est désactivé.  
+Usage : `/fk rules globalChatPrefix <caractère>`  
+Par défaut : `/fk rules globalChatPrefix !` 
 
 ### HealthBelowName
 Les joueurs peuvent voir la vie des autres joueurs si cette règle est active.  

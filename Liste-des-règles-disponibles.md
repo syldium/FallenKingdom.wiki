@@ -84,7 +84,7 @@ Usage : `/fk rules friendlyFire <true|false>`
 Par défaut : `/fk rules friendlyFire true`
 
 ### GlobalChatPrefix
-Le plugin permet de différencer deux chat : un réservé à l'équipe et un autre global. Cette règle définit le caractère de début de message pour passer au chat global, ou si elle n'est pas définie, le chat d'équipe est désactivé.  
+Le plugin différencie deux chat : un réservé à l'équipe et un autre global. Cette règle définit le caractère de début de message pour passer au chat global, ou si elle n'est pas définie, que le chat d'équipe est désactivé.  
 Usage : `/fk rules globalChatPrefix <caractère>`  
 Par défaut : `/fk rules globalChatPrefix !` 
 

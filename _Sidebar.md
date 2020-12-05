@@ -25,7 +25,7 @@
 
 - Développeurs : Etrenak, fabulacraft & syldium
 - Contributeur : Blendman974
-- Helpers : Daminos & IkaRio
+- Helpers : Daminos & IkaRio198
 
 → [Spigot](https://www.spigotmc.org/resources/fallenkingdom.38878/)
 → [GitHub](https://github.com/Etrenak/FallenKingdom)

@@ -1,4 +1,4 @@
-Le plugin Fallen Kingdom possède une liste de fonctionnalités avancées décrite ci-dessous.
+Le plugin Fallen Kingdom possède une liste de fonctionnalités avancées décrites ci-dessous.
 
 ## Commande OP only
 
@@ -8,13 +8,13 @@ Plus précisément, les permissions sont :
 -   `fallenkingdom.player` pour les commandes de joueurs (`default: true`)
 -   `fallenkingdom.admin` pour celles qui éditent la partie (`default: op`)
 
-## Activé le plugin selement dans certains monde
+## Activer le plugin seulement dans certains mondes
 
-Par default, le plugin est activé dans tous les mondes du serveur et l'interdiction de posé des blocs est activé à partir du moment qu'il y a au moins une base dans la dimention. Le scoreboard est quant à lui visible dans toutes les dimensions.
+Par défaut, le plugin est activé dans tous les mondes du serveur. L'interdiction de pose des blocs est activée dès lors qu'une base est définie dans cette dimension.
 
-Il est tous de même possible de désactivé le plugin dans certaines dimensions : dans ce cas là, il se comportera comme si le plugin n'était pas présent dans ces dimensions (pas de règle du plugin, pas de scoreboard, ...)
+Il est tous de même possible de n'activer le plugin que dans certaines dimensions : il ne se déclenchera pas dans les autres mondes (pas de règle du plugin, pas de scoreboard…).
 
-Pour ce faire : il faut activé la vérification du monde avec `world-check: true` dans le fichier `./plugins/FallenKingdom/config.yml`. Ainsi que de modifié les valeurs de `affected-worlds` avec la liste des dimensions qui doivent être affecté.
+Pour ce faire : il faut activer la vérification du monde avec `world-check: true` dans le fichier `./plugins/FallenKingdom/config.yml` et modifier la liste des mondes affectés dans la section `affected-worlds`.
 
 Exemple :
 
@@ -29,12 +29,12 @@ affected-worlds:
     - my_custom_dimension
 ```
 
-> Ici, le plugin sera activé dans les trois dimensions de base ainsi que dans la dimension personnalisé `my_custom_dimension` mais pas dans des dimensions portant d'autre nom.
+> Ici, le plugin sera activé dans les trois dimensions de base (si leur nom n'a pas été modifié) ainsi que dans la dimension personnalisée `my_custom_dimension` mais pas dans des dimensions portant d'autre nom.
 
-> ⚠️ Le plugin ne permet pas de créer des dimensions personnalisées : selement de s'activé ou non dans certain monde.
+> ⚠️ Le plugin ne permet pas de créer des dimensions personnalisées : seulement de s'activer ou non dans certain monde.
 
-> Le plugin est aussi compatible avec les [dimensions datapack](https://syldium.github.io/worldgen/).
+> Le plugin est aussi compatible avec les [dimensions personnalisées avec datapack](https://syldium.github.io/worldgen/) depuis Minecraft 1.16.2.
 
-## MCFunction personnalisées
+## Déclencher des .mcfunction
 
-Il est possible de déclancher des MCFunctions personnalisées directement à l'aide d'évenement du plugin -> [Les MCfunctions avec le plugin](https://github.com/Etrenak/FallenKingdom/wiki/Les-mcfunctions-avec-le-plugin)
+Il est possible de déclencher des .mcfunction personnalisées lorsqu'un évènement particulier se produit -> [Les .mcfunction avec le plugin](https://github.com/Etrenak/FallenKingdom/wiki/Les-mcfunctions-avec-le-plugin)

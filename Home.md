@@ -34,22 +34,22 @@ __Le plugin est entièrement gratuit, vous pouvez donc jouer avec gratuitement !
 ## Guides 📌
 
 Tu souhaites retourner à l'accueil ?
-   → [Retourner à l'Accueil.](https://github.com/Etrenak/FallenKingdom/wiki)
+   → [Accueil.](https://github.com/Etrenak/FallenKingdom/wiki)
 
 Tu souhaites rapidement configurer ton FK ?
    → [Configure ton FK rapidement !](https://github.com/Etrenak/FallenKingdom/wiki/Configurer-son-FK-rapidement)
 
 Tu aimerais savoir quels sont les différentes facettes du plugin configurables ?
-   → [Interagis avec le plugin durant la partie !](https://github.com/Etrenak/FallenKingdom/wiki/Gestion-de-la-partie)
+   → [Gestion de la partie !](https://github.com/Etrenak/FallenKingdom/wiki/Gestion-de-la-partie)
 
 Tu souhaites connaître toutes les règles du plugin disponibles ?
-   → [L'explication de toutes les règles du plugin !](https://github.com/Etrenak/FallenKingdom/wiki/Liste-des-r%C3%A8gles-disponibles)
+   → [Règles du plugin !](https://github.com/Etrenak/FallenKingdom/wiki/Liste-des-r%C3%A8gles-disponibles)
+
+Tu souhaites voir un aperçu des différentes commandes du plugin ?
+   → [Commandes du plugin !](https://github.com/Etrenak/FallenKingdom/wiki/Commandes-du-plugin)
 
 Tu souhaites configurer des fonctions Minecraft avec le plugin (1.12+) ?
    → [Mets en place des fonctions personnalisées !](https://github.com/Etrenak/FallenKingdom/wiki/Les-mcfunctions-avec-le-plugin)
-
-Tu souhaites voir un aperçu des différentes commandes du plugin ?
-   → [Obtiens un aperçu des commandes du plugin !](https://github.com/Etrenak/FallenKingdom/wiki/Commandes-du-plugin)
 
 Tu as d'autres questions ?
    → [La FAQ pour répondre à tes questions !](https://github.com/Etrenak/FallenKingdom/wiki/FAQ)

@@ -9,12 +9,12 @@
 
 **Guides**
 
-- [Retourner à l'Accueil](https://github.com/Etrenak/FallenKingdom/wiki)
+- [Accueil](https://github.com/Etrenak/FallenKingdom/wiki)
 - [Configure ton FK rapidement](https://github.com/Etrenak/FallenKingdom/wiki/Configurer-son-FK-rapidement)
-- [Interagis avec le plugin durant la partie](https://github.com/Etrenak/FallenKingdom/wiki/Gestion-de-la-partie)
-- [L'explication de toutes les règles du plugin](https://github.com/Etrenak/FallenKingdom/wiki/Liste-des-r%C3%A8gles-disponibles)
+- [Gestion de la partie](https://github.com/Etrenak/FallenKingdom/wiki/Gestion-de-la-partie)
+- [Règles du plugin](https://github.com/Etrenak/FallenKingdom/wiki/Liste-des-r%C3%A8gles-disponibles)
+- [Commandes du plugin](https://github.com/Etrenak/FallenKingdom/wiki/Commandes-du-plugin)
 - [Mets en place des fonctions personnalisées](https://github.com/Etrenak/FallenKingdom/wiki/Les-mcfunctions-avec-le-plugin)
-- [Obtiens un aperçu des commandes du plugin](https://github.com/Etrenak/FallenKingdom/wiki/Commandes-du-plugin)
 
 **Dépannage**
 

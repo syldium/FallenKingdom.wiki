@@ -5,7 +5,7 @@ Voici la présentation du plugin **FallenKingdom** développé par *Etrenak*, *f
 
 Ce plugin est un plugin FK, autrement dit un plugin pour faire des FallenKingdoms. Un jeu qui a été inventé par *Zelvac* mais a été popularisé principalement grâce à *Siphano* et à *Frigiel* au cours de ces dernières années.
 
-Le plugin supporte toutes les versions de Minecraft __Java Édition__ supérieur à la 1.8.3, néanmoins il est conseillé d'utiliser la dernière version de Minecraft, ainsi que [PaperMC](https://papermc.io/), pour avoir accès à de nombreuses fonctionnalités et optimisations en plus !
+Le plugin supporte toutes les versions de Minecraft __Java Édition__ de la `1.8.3` à la `1.16.4`, néanmoins il est conseillé d'utiliser la dernière version de Minecraft, ainsi que [PaperMC](https://papermc.io/), pour avoir accès à de nombreuses fonctionnalités et optimisations en plus !
 
 **Langues disponibles  :**
 - :fr: Français
@@ -51,9 +51,11 @@ Tu souhaites voir un aperçu des différentes commandes du plugin ?
 Tu souhaites configurer des fonctions Minecraft avec le plugin (1.12+) ?
    → [Mets en place des fonctions personnalisées !](https://github.com/Etrenak/FallenKingdom/wiki/Les-mcfunctions-avec-le-plugin)
 
+Tu souhaites connaître les fonctionnalités avancées du plugin ?
+   → [Fonctionnalités avancées du plugin !](https://github.com/Etrenak/FallenKingdom/wiki/Fonctionnalit%C3%A9s-avanc%C3%A9es)
+
 Tu as d'autres questions ?
    → [La FAQ pour répondre à tes questions !](https://github.com/Etrenak/FallenKingdom/wiki/FAQ)
-
 
 ## Liens externes 🌐
 
@@ -70,3 +72,4 @@ Tu as d'autres questions ?
 - [Liste des règles disponibles](https://github.com/Etrenak/FallenKingdom/wiki/Liste-des-règles-disponibles)
 - [Les mcfunctions avec le plugin](https://github.com/Etrenak/FallenKingdom/wiki/Les-mcfunctions-avec-le-plugin)
 - [Commandes du plugin](https://github.com/Etrenak/FallenKingdom/wiki/Commandes-du-plugin)
+- [Fonctionnalités avancées](https://github.com/Etrenak/FallenKingdom/wiki/Fonctionnalit%C3%A9s-avanc%C3%A9es)

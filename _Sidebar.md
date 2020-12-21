@@ -14,7 +14,7 @@
 - [Gestion de la partie](https://github.com/Etrenak/FallenKingdom/wiki/Gestion-de-la-partie)
 - [Règles du plugin](https://github.com/Etrenak/FallenKingdom/wiki/Liste-des-r%C3%A8gles-disponibles)
 - [Commandes du plugin](https://github.com/Etrenak/FallenKingdom/wiki/Commandes-du-plugin)
-- [Mets en place des fonctions personnalisées](https://github.com/Etrenak/FallenKingdom/wiki/Les-mcfunctions-avec-le-plugin)
+- [Fonctionnalités avancées du plugin](https://github.com/Etrenak/FallenKingdom/wiki/Fonctionnalit%C3%A9s-avanc%C3%A9es)
 
 **Dépannage**
 

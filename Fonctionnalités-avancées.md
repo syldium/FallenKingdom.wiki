@@ -10,9 +10,9 @@ Plus précisément, les permissions sont :
 
 ## Activer le plugin seulement dans certains mondes
 
-Par défaut, le plugin est activé dans tous les mondes du serveur. L'interdiction de pose des blocs est activée dès lors qu'une base est définie dans cette dimension.
+Par défaut, le plugin est activé dans tous les mondes du serveur. L'interdiction de poser des blocs est activée dès lors qu'une base est définie dans cette dimension.
 
-Il est tous de même possible de n'activer le plugin que dans certaines dimensions : il ne se déclenchera pas dans les autres mondes (pas de règle du plugin, pas de scoreboard…).
+Il est tout de même possible de n'activer le plugin que dans certaines dimensions : il ne se déclenchera pas dans les autres mondes (pas de règle du plugin, pas de scoreboard…).
 
 Pour ce faire : il faut activer la vérification du monde avec `world-check: true` dans le fichier `./plugins/FallenKingdom/config.yml` et modifier la liste des mondes affectés dans la section `affected-worlds`.
 
@@ -31,9 +31,9 @@ affected-worlds:
 
 > Ici, le plugin sera activé dans les trois dimensions de base (si leur nom n'a pas été modifié) ainsi que dans la dimension personnalisée `my_custom_dimension` mais pas dans des dimensions portant d'autre nom.
 
-> ⚠️ Le plugin ne permet pas de créer des dimensions personnalisées : seulement de s'activer ou non dans certain monde.
+> ⚠️ Le plugin ne permet pas de créer des dimensions personnalisées : seulement de s'activer ou non dans certains mondes.
 
-> Le plugin est aussi compatible avec les [dimensions personnalisées avec datapack](https://syldium.github.io/worldgen/) depuis Minecraft 1.16.2.
+> Le plugin est aussi compatible avec les [dimensions personnalisées avec datapack](https://syldium.github.io/worldgen/) depuis Minecraft `1.16.2`.
 
 ## Déclencher des .mcfunction
 

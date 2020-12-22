@@ -41,6 +41,7 @@ __➥ La *blocklist* est la liste de blocs qui peuvent être posés en dehors de
 - `/fk rules NetherCap` ----------- Définit le jour auquel le nether devient accessible.
 - `/fk rules Endcap` -------------- Définit le jour auquel l'end devient accessible.
 - `/fk rules List` ---------------- Donne la liste des règles activées.
+- `/fk rules GlobalChatPrefix` ---- Modifier le préfixe pour parler dans le chat global.
 
 
 ### Partie

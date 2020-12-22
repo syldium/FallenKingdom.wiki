@@ -12,6 +12,7 @@ Cette page du wiki répertorie la quasi totalité des commandes du plugin !
 - `/fk team ChestsRoom` ----- Gérer le système de salle des coffres.
 - `/fk team SetBase` -------- Crée la base de l'équipe. Le contour sera de la matière du bloc dans votre main, ou alors celui précisé juste après le rayon.
 - `/fk team List` ----------- Donne le détail de toutes les équipes.
+- `/fk team Tp` ------------- Téléporte dans la base d'une équipe.
 
 
 ### Règles

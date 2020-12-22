@@ -43,14 +43,14 @@ Il suffit maintenant de mettre `true` à la place de `false` sur la ligne 5 !
 
 ### Chemin d'accès de nos fonctions (1.12)
 
-En 1.12 les fonctions sont stockés dans le dossier de la carte du serveur (par défaut nommé `world`) : `./world/data/functions`.
+En `1.12` les fonctions sont stockés dans le dossier de la carte du serveur (par défaut nommé `world`) : `./world/data/functions`.
 
 Désormais créons un sous dossier dans le dossier `functions`, nous devons l'appelé `fallenkingdom` et c'est dans ce dossier que nous créerons toutes nos fonctions.
 
 
 ### Chemin d'accès de nos fonctions (1.13+)
 
-À partir de la 1.13, les fonctions sont stockés dans les packs de données, ou datapacks en anglais : `./world/datapacks`.
+À partir de la `1.13`, les fonctions sont stockés dans les packs de données, ou `datapacks` en anglais : `./world/datapacks`.
 
 Dans votre carte (par défaut nommé `world`), ouvrez à présent votre dossier datapacks et créez en un nouveau que vous pouvais par exemple nommé `fkdatapack`, ouvrez celui-ci et créez un fichier `pack.mcmeta` et mettez à l'intérieur :
 
@@ -58,10 +58,11 @@ Dans votre carte (par défaut nommé `world`), ouvrez à présent votre dossier 
 {
     "pack": {
         "description": "fk functions",
-        "pack_format": 5
+        "pack_format": 6
     }
 }
 ```
+La valeur `"pack_format"` est variable selon votre version de Minecraft, de la `1.13` à la `1.14.4` le `pack_format` est `4`, de la `1.15` à la `1.16.1` ce sera `5`, et de la `1.16.2` à la `1.16.4` ce sera `6` !
 
 Maintenant que vous avez enregistré votre fichier `pack.mcmeta` créez un nouveau fichier `data`, à l'intérieur de ce dossier créez un nouveau fichier, nous allons l'appeler par exemple `fk` (si vous souhaitez l'appeler autrement, sachez que ce fichier peut uniquement contenir les symboles suivants : "0123456789", "abcdefghijklmnopqrstuvwxyz", et "_-").
 

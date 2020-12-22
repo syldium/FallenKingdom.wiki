@@ -75,12 +75,12 @@ affected-worlds:
 **Sachez qu'avant tout, les `tips` sont automatiquements desactivés au lancement de la partie !**
 Pour les désactiver, il faut les retirer de votre fichier de traduction : `./plugins/FallenKingdom/locales/fr.properties`.
 
-Aperçu des lignes 313 à 326 (lignes où sont présent les `tips`) du fichier de traduction `fr.properties` :
+Aperçu des lignes 330 à 343 (lignes où sont présent les `tips`) du fichier de traduction `fr.properties` :
 
 ```properties
-tip.bug=Un problème ? Alertez l'équipe de développement !
+tip.bug=Un problème ? Alertez ľéquipe de développement !
 tip.chargedCreepers=Gérer les creepers chargés qui donnent de la &cTNT&b !
-tip.dayDuration=Changer la durée d'un jour !
+tip.dayDuration=Changer la durée ďun jour !
 tip.disabledPotions=Désactivez certaines potions de la partie !
 tip.discord=Notre discord : &e&lhttps://discord.gg/NwqFNa6 &b!
 tip.doPauseAfterDay=Mettre en pause à la fin de la journée !
@@ -89,12 +89,12 @@ tip.placeBlockInCave=Pour poser des blocs en caverne !
 tip.restore=À utiliser après une pause !
 tip.scoreboardEdit=Modifier le scoreboard à votre guise !
 tip.starterInv=Personnalisez le stuff de départ !
-tip.tabCompletion=Faites &l[tab] &ben écrivant votre commande, elle s'écrira toute seule &b!
+tip.tabCompletion=Faites &l[tab] &ben écrivant votre commande, elle s`écrira toute seule &b!
 tip.tntJump=Empêcher les tours en &cTNT&b !
 tip.waterNextToBase=Les seaux ne peuvent être posés contre une muraille adverse !
 ```
 
-En retirant, les lignes ci-dessus (seulement ce qu'il y a après les `=`) de votre fichier de traduction (sans oublier d'enregistrer les modifications) puis en faisant un `/reload` sur votre serveur, les `tips` n’apparaîtront plus !
+En retirant, les lignes ci-dessus __**(seulement ce qu'il y a après les `=`)**__ de votre fichier de traduction (sans oublier d'enregistrer les modifications) puis en faisant un `/reload` sur votre serveur, les `tips` n’apparaîtront plus !
 > :warning: Les `tips` sont des conseils (littéralement), il est donc conseiller de les laisser pour une configuration optimale !
 
 ### Comment ajouter une map personnalisée sur mon serveur ? :thinking:

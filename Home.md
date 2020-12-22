@@ -12,9 +12,10 @@ Le plugin supporte toutes les versions de Minecraft __Java Édition__ de la `1.8
 - :gb: Anglais/English
 - :de: Allemand/Deutsch
 
-⚠️ :gb: _Please note that the wiki is not translated into English and is therefore only available in French. Nevertheless, support in English is available on [our Discord server](https://discord.com/invite/SmAAFxh) for any questions._
+:gb: _Please note that the wiki is not translated into English and is therefore only available in French (only the FAQ has been translated, it is available in [our Discord server](https://discord.com/invite/SmAAFxh)). Nevertheless, support in English is available on [our Discord server](https://discord.com/invite/SmAAFxh) for any questions._
+**
 
-⚠️ :de: _Bitte beachten Sie, dass das Wiki nicht ins Deutsche übersetzt ist und daher nur auf Französisch zur Verfügung steht. Wenn Sie jedoch Fragen haben, können Sie sich gerne auf [unserem Discord-Server](https://discord.com/invite/SmAAFxh) beitreten._
+:de: _Bitte beachten Sie, dass das Wiki nicht ins Deutsche übersetzt ist und daher nur auf Französisch zur Verfügung steht. Wenn Sie jedoch Fragen haben, können Sie sich gerne auf [unserem Discord-Server](https://discord.com/invite/SmAAFxh) beitreten._
 
 **License :**
 Ce plugin est mis à disposition selon les termes de la [Licence Creative Commons Attribution - Pas d'Utilisation Commerciale - Pas de Modification 4.0 International](https://creativecommons.org/licenses/by-nc-nd/4.0/).

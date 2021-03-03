@@ -80,7 +80,7 @@ Pour ouvrir ce type de fichiers, la plupart des logiciels de traitement de texte
 
 Désormais, ouvrez votre fichier `newday.mcfunction` et écrivez la commande à exécuter sans le `/` (une commande par ligne), dans ce tutoriel nous allons utiliser les commandes `tellraw` & `title`.
 
-J'ai envie qu'à chaque nouveau jour, il y ai écrit : "Bonjour !" avec la couleur verte dans le tchat et qu'un titre s'affiche sur l'écran avec écrit : "Un jour est passé !" de couleur jaune.
+J'ai envie qu'à chaque nouveau jour, il y ait écrit : "Bonjour !" avec la couleur verte dans le tchat et qu'un titre s'affiche sur l'écran avec écrit : "Un jour est passé !" de couleur jaune.
 Pour faire cela notre fichier `newday.mcfunction` ressemblera à ça :
 
 ```mcfunction

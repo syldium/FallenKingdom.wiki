@@ -94,7 +94,7 @@ tip.tntJump=Empêcher les tours en &cTNT&b !
 tip.waterNextToBase=Les seaux ne peuvent être posés contre une muraille adverse !
 ```
 
-En retirant, les lignes ci-dessus __**(seulement ce qu'il y a après les `=`)**__ de votre fichier de traduction (sans oublier d'enregistrer les modifications) puis en faisant un `/reload` sur votre serveur, les `tips` n’apparaîtront plus !
+En retirant, les lignes ci-dessus __**(seulement ce qu'il y a après les `=`)**__ de votre fichier de traduction (sans oublier d'enregistrer les modifications) puis en redémarrant votre serveur, les `tips` n’apparaîtront plus !
 > :warning: Les `tips` sont des conseils (littéralement), il est donc conseiller de les laisser pour une configuration optimale !
 
 ### Comment ajouter une map personnalisée sur mon serveur ? :thinking:

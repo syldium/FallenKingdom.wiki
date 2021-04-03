@@ -48,9 +48,6 @@ Tu souhaites connaître toutes les règles du plugin disponibles ?
 Tu souhaites voir un aperçu des différentes commandes du plugin ?
    → [Commandes du plugin !](https://github.com/Etrenak/FallenKingdom/wiki/Commandes-du-plugin)
 
-Tu souhaites configurer des fonctions Minecraft avec le plugin (1.12+) ?
-   → [Mets en place des fonctions personnalisées !](https://github.com/Etrenak/FallenKingdom/wiki/Les-mcfunctions-avec-le-plugin)
-
 Tu souhaites personnaliser le scoreboard de la partie ?
    → [Personnalise ton scoreboard !](https://github.com/Etrenak/FallenKingdom/wiki/Personnaliser-son-scoreboard)
 

@@ -51,6 +51,9 @@ Tu souhaites voir un aperçu des différentes commandes du plugin ?
 Tu souhaites configurer des fonctions Minecraft avec le plugin (1.12+) ?
    → [Mets en place des fonctions personnalisées !](https://github.com/Etrenak/FallenKingdom/wiki/Les-mcfunctions-avec-le-plugin)
 
+Tu souhaites personnaliser le scoreboard de la partie ?
+   → [Personnalise ton scoreboard !](https://github.com/Etrenak/FallenKingdom/wiki/Personnaliser-son-scoreboard)
+
 Tu souhaites connaître les fonctionnalités avancées du plugin ?
    → [Fonctionnalités avancées du plugin !](https://github.com/Etrenak/FallenKingdom/wiki/Fonctionnalit%C3%A9s-avanc%C3%A9es)
 
@@ -73,3 +76,4 @@ Tu as d'autres questions ?
 - [Les mcfunctions avec le plugin](https://github.com/Etrenak/FallenKingdom/wiki/Les-mcfunctions-avec-le-plugin)
 - [Commandes du plugin](https://github.com/Etrenak/FallenKingdom/wiki/Commandes-du-plugin)
 - [Fonctionnalités avancées](https://github.com/Etrenak/FallenKingdom/wiki/Fonctionnalit%C3%A9s-avanc%C3%A9es)
+- [Personnaliser son scoreboard](https://github.com/Etrenak/FallenKingdom/wiki/Personnaliser-son-scoreboard)

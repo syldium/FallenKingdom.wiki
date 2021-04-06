@@ -65,5 +65,4 @@ Sans doute l'élément le plus inutile... Pour changer la couleur de l'annonce, 
 
 ### Confirmer son annonce
 
-C'est bon, vous avez fini ? Parfait, ajoutez la réaction "✅".
-> ⚠️ Attention, en ajoutez cette réaction vous vous engagez à envoyer votre annonce.
+C'est bon, vous avez fini ? Parfait, ajoutez la réaction "✅". Le bot attend deux réponses possibles, soit `confirm`, pour confirmer l'envoie de votre annonce, soit `cancel`, pour annuler au cas où vous auriez fait une mauvaise manipulation.

@@ -25,7 +25,7 @@ Pour configurer la version du jeu, ajoutez la réaction "⛏️". Le bot attend 
 
 #### Les versions crackées
 
-BOUHHH IL JOUE ENCORE AVEC LE JEU CRACKÉ EN 2021 BOUHHH. Haha, je rigole bien sûr, on vous aime les joueurs en version crackée ! ❤️ *Néanmoins, vous pouvez acheter le jeu sur [minecraft.net](https://www.minecraft.net/fr-fr/).* Bref, si vous acceptez les versions crackées sur votre serveur, ajoutez la réaction "🌐".
+[BOUHHH IL JOUE ENCORE AVEC LE JEU CRACKÉ EN 2021 BOUHHH](https://cdn.discordapp.com/attachments/349616664591204374/699147073651605554/Ladies_And_Gentlemen_We_Got_Him_Fbi_Edition-1.mp4). Haha, je rigole bien sûr, on vous aime les joueurs en version crackée ! ❤️ *Néanmoins, vous pouvez acheter le jeu sur [minecraft.net](https://www.minecraft.net/fr-fr/).* Bref, si vous acceptez les versions crackées sur votre serveur, ajoutez la réaction "🌐".
 
 #### Le nombre d'équipes
 

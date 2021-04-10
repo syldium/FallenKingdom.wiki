@@ -1,6 +1,8 @@
 [FallenBot](https://github.com/IkaRio198/FallenBot) est un bot [Discord](https://discord.com/) pour le [serveur Discord Devsylone](https://discord.gg/SmAAFxh). Il sert à bien organiser ses parties de Fallen Kingdoms. Vous verrez dans cette page comment l'utiliser comme un pro ! 😎
 
 
+## Utiliser FallenBot
+
 ### Créer une annonce
 
 Avant tout, vous devez rejoindre le [serveur Discord Devsylone](https://discord.gg/SmAAFxh), c'est sur celui-ci que sera envoyé votre annonce !
@@ -66,3 +68,8 @@ Sans doute l'élément le plus inutile... Pour changer la couleur de l'annonce, 
 ### Confirmer son annonce
 
 C'est bon, vous avez fini ? Parfait, ajoutez la réaction "✅". Le bot attend deux réponses possibles, soit `confirm`, pour confirmer l'envoie de votre annonce, soit `cancel`, pour annuler au cas où vous auriez fait une mauvaise manipulation.
+
+
+## Installer FallenBot sur son serveur
+
+Ce n'est **actuellement** pas possible d'installer FallenBot sur votre serveur... (enfin si, mais ça demande de s'y connaitre un peu)

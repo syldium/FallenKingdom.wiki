@@ -68,8 +68,3 @@ Sans doute l'élément le plus inutile... Pour changer la couleur de l'annonce, 
 ### Confirmer son annonce
 
 C'est bon, vous avez fini ? Parfait, ajoutez la réaction "✅". Le bot attend deux réponses possibles, soit `confirm`, pour confirmer l'envoie de votre annonce, soit `cancel`, pour annuler au cas où vous auriez fait une mauvaise manipulation.
-
-
-## Installer FallenBot sur son serveur (Windows seulement)
-
-Ce n'est **actuellement** pas possible d'installer FallenBot sur votre serveur... (enfin si, mais ça demande de s'y connaitre un peu)

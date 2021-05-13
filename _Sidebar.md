@@ -10,8 +10,8 @@
 **Guides**
 
 - [Accueil](https://github.com/Etrenak/FallenKingdom/wiki)
-- [Configure son FK rapidement](https://github.com/Etrenak/FallenKingdom/wiki/Configurer-son-FK-rapidement)
-- [Personnalise son scoreboard](https://github.com/Etrenak/FallenKingdom/wiki/Personnaliser-son-scoreboard)
+- [Configurez votre FK rapidement](https://github.com/Etrenak/FallenKingdom/wiki/Configurer-son-FK-rapidement)
+- [Personnalisez votre scoreboard](https://github.com/Etrenak/FallenKingdom/wiki/Personnaliser-son-scoreboard)
 - [Gestion de la partie](https://github.com/Etrenak/FallenKingdom/wiki/Gestion-de-la-partie)
 - [Règles du plugin](https://github.com/Etrenak/FallenKingdom/wiki/Liste-des-r%C3%A8gles-disponibles)
 - [Commandes du plugin](https://github.com/Etrenak/FallenKingdom/wiki/Commandes-du-plugin)

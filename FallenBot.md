@@ -44,7 +44,7 @@ Si votre Fallen Kingdom possède un maître de la partie (communément appelé, 
 #### La présence d'un serveur Discord
 
 Si votre Fallen Kingdom nécessite d'être dans un certain serveur Discord, pour pouvoir vocal j'imagine, ajoutez la réaction "🔗", et précisez le lien de votre serveur Discord, la syntaxe attendue est un lien ramenant vers un serveur Discord, ça par exemple : `https://discord.gg/SmAAFxh`.
-> ⚠️ Attention, votre serveur Discord nécessite d'être respectueux, pour plus de détails, référez-vous au [#règles](https://discord.gg/8HmTgeayEy).
+> ⚠️ Attention, votre serveur Discord nécessite d'être respectueux, pour plus de détails, référez-vous aux [#règles](https://discord.gg/8HmTgeayEy).
 
 #### La notification des potentiels joueurs
 

@@ -41,44 +41,37 @@ Il suffit maintenant de mettre `true` à la place de `false` sur la ligne 5 !
 À présent que nous avons activé le support des fonctions avec le plugin, avant de créer nos propres fonctions, on va voir où devons-nous les créer !
 
 
-### Chemin d'accès de nos fonctions (1.12)
+### Chemin d'accès
 
-En `1.12` les fonctions sont stockés dans le dossier de la carte du serveur (par défaut nommé `world`) : `./world/data/functions`.
+|1.12|1.13+|
+|----|-----|
+|`world/data/functions/fallenkingdom`|`world/datapacks/<datapack>/data/fallenkingdom/functions`|
 
-Désormais créons un sous dossier dans le dossier `functions`, nous devons l'appelé `fallenkingdom` et c'est dans ce dossier que nous créerons toutes nos fonctions.
+Les fonctions sont stockées dans le répertoire de la carte principale du serveur. Par défaut le monde se situe dans le dossier `world`. Ces répertoires sont à créer s'ils n'existent pas.
 
+En **1.12**, les fonctions sont directement définies pour le monde.
 
-### Chemin d'accès de nos fonctions (1.13+)
-
-À partir de la `1.13`, les fonctions sont stockés dans les packs de données, ou `datapacks` en anglais : `./world/datapacks`.
-
-Dans votre carte (par défaut nommé `world`), ouvrez à présent votre dossier datapacks et créez en un nouveau que vous pouvais par exemple nommé `fkdatapack`, ouvrez celui-ci et créez un fichier `pack.mcmeta` et mettez à l'intérieur :
-
+À partir de la **1.13**, ce sont les packs de données ou *datapacks* en anglais qui contiennent les fonctions et d'autres ressources pour le jeu. Remplacez `<datapack>` par le nom de votre choix.
+Ajoutez un fichier `pack.mcmeta` pour que le *datapack* soit reconnu (`world/datapacks/<datapack>/pack.mcmeta`).
 ```json
 {
     "pack": {
         "description": "fk functions",
-        "pack_format": 6
+        "pack_format": 7
     }
 }
 ```
-La valeur `"pack_format"` est variable selon votre version de Minecraft, de la `1.13` à la `1.14.4` le `pack_format` est `4`, de la `1.15` à la `1.16.1` ce sera `5`, et de la `1.16.2` à la `1.16.5` ce sera `6` !
-
-Maintenant que vous avez enregistré votre fichier `pack.mcmeta` créez un nouveau fichier `data`, à l'intérieur de ce dossier créez un nouveau fichier, nous allons l'appeler par exemple `fk` (si vous souhaitez l'appeler autrement, sachez que ce fichier peut uniquement contenir les symboles suivants : "0123456789", "abcdefghijklmnopqrstuvwxyz", et "_-").
-
-Dans votre dossier `fk` nous allons encore créer un autre fichier que vous allez nommé `functions` et à l’intérieur de ce dossier `functions` on va encore une fois créer un nouveau fichier (promis c'est le dernier) que vous devez appelé `fallenkingdom`.
-
-Et c'est dans ce dossier `fallenkingdom` que seront stockés toutes nos fonctions !
 
 
-### Créer nos fonctions (1.12+)
+### Créer nos fonctions
 
-Dans ce tutoriel, nous allons utiliser `newday` comme exemple, créez un fichier (dans le dossier `fallenkingdom`) et nommez-le `newday.mcfunction`.
-Pour ouvrir ce type de fichiers, la plupart des logiciels de traitement de texte font l'affaire (bloc-notes, notepad++ etc).
+La plupart des éditeurs de texte peuvent faire l'affaire pour commencer (bloc-notes, notepad++ etc).
 
-[Comme dit plus haut](https://github.com/Etrenak/FallenKingdom/wiki/Les-mcfunctions-avec-le-plugin#activer-les-fonctions-avec-le-plugin-), la fonction `newday` s'exécutera à chaque nouveau jour.
+[Comme dit plus haut](https://github.com/Etrenak/FallenKingdom/wiki/Les-mcfunctions-avec-le-plugin#activer-les-fonctions-avec-le-plugin-), la fonction `newday` s'exécutera à chaque nouveau jour. Nous allons créer cette fonction qui sera appelée à chaque nouveau jour :
+- 1.12 : `world/data/functions/fallenkingdom/newday.mcfunction`
+- 1.13+ : `world/datapacks/<datapack>/data/fallenkingdom/functions/newday.mcfunction`
 
-Désormais, ouvrez votre fichier `newday.mcfunction` et écrivez la commande à exécuter sans le `/` (une commande par ligne), dans ce tutoriel nous allons utiliser les commandes `tellraw` & `title`.
+Désormais, ouvrez votre fichier `newday.mcfunction` et écrivez la commande à exécuter sans le `/` (une commande par ligne). Nous utiliserons pour l'exemple les commandes `tellraw` et `title`.
 
 J'ai envie qu'à chaque nouveau jour, il y ait écrit : "Bonjour !" avec la couleur verte dans le tchat et qu'un titre s'affiche sur l'écran avec écrit : "Un jour est passé !" de couleur jaune.
 Pour faire cela notre fichier `newday.mcfunction` ressemblera à ça :

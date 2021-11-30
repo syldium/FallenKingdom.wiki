@@ -11,8 +11,8 @@
 
 - [Accueil](https://github.com/Etrenak/FallenKingdom/wiki)
 - [Configurez votre FK rapidement](https://github.com/Etrenak/FallenKingdom/wiki/Configurer-son-FK-rapidement)
-- [Personnalisez votre scoreboard](https://github.com/Etrenak/FallenKingdom/wiki/Personnaliser-son-scoreboard)
-- [Gestion de la partie](https://github.com/Etrenak/FallenKingdom/wiki/Gestion-de-la-partie)
+- [Gérez de la partie](https://github.com/Etrenak/FallenKingdom/wiki/Gestion-de-la-partie)
+- [Modifiez l'affichage](https://github.com/Etrenak/FallenKingdom/wiki/Affichage)
 - [Règles du plugin](https://github.com/Etrenak/FallenKingdom/wiki/Liste-des-r%C3%A8gles-disponibles)
 - [Commandes du plugin](https://github.com/Etrenak/FallenKingdom/wiki/Commandes-du-plugin)
 - [Fonctionnalités avancées du plugin](https://github.com/Etrenak/FallenKingdom/wiki/Fonctionnalit%C3%A9s-avanc%C3%A9es)

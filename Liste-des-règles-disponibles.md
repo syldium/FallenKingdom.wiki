@@ -23,6 +23,11 @@ Usage : `/fk rules allowBlock [nom]`
 Par défaut : feu, pancartes, torches, torches de redstone
 > :warning: Le bloc de TNT n’a pas besoin d’être ajouté à cette liste ! Il sera autorisé à partir du jour du *tntCap*. Les vérifications à propos du bloc de TNT sont prioritaires à *allowBlock* dans l’exécution et l’ignoreront.
 
+### BucketAssault
+Les assauts en récupérant/plaçant des sources d'eau ou de lave sont possibles lorsque cette règle est active. La neige poudreuse compte comme un bloc et non comme un liquide bien que dans un seau.  
+Usage : `/fk rules bucketAssault <true|false>`  
+Par défaut : `/fk rules bucketAssault false` 
+
 ### CaptureRate
 Le taux de joueurs d'une équipe nécessaire pour démarrer une capture d'une salle des coffres est définit par cette règle. Si par exemple, la valeur de la règle est égale à 33% et il y a 3 joueurs par équipe, alors il suffit d'un seul joueur pour commencer une capture. Noter que cette règle fait partie du système de gestion automatique des coffres, accessible avec la commande `/fk team chestsRoom`.  
 Usage : `/fk rules captureRate <pourcentage>`  

@@ -19,11 +19,11 @@ Configurer son annonce est très facile. Le bot vous explique les différents é
 
 #### La date
 
-Sans doute l'élément le plus important de votre annonce, pour la configurer, ajoutez la réaction "🕙". Le bot attend une syntaxe irréprochable sur la date, vous devez l'exprimer comme ceci : `jj/mm/aaaa | HHhMM`. Donc si votre Fallen Kingdom a lieu par exemple le 16 Juillet 2021 à 14h30, commencez déjà par souhaiter un joyeux anniversaire à `syldium#2002`... Euh, je m'égare, je vous prie de m'excuser. Donc je reprends, si votre Fallen Kingdom a lieu par exemple le 16 Juillet 2021 à 14h30, la syntaxe sera `16/07/2021 | 14h30`. Vous suivez jusque là ? Tant mieux c'est que le début.
+Sans doute l'élément le plus important de votre annonce, pour la configurer, ajoutez la réaction "🕙". Le bot attend une syntaxe irréprochable sur la date, vous devez l'exprimer comme ceci : `jj/mm/aaaa | HHhMM`. Donc, si votre Fallen Kingdom a lieu par exemple le 30 décembre 2021 à 14h30, la syntaxe sera `30/12/2021 | 14h30`. Vous suivez jusque-là ? Tant mieux c'est que le début.
 
 #### La version de Minecraft
 
-Pour configurer la version du jeu, ajoutez la réaction "⛏️". Le bot attend une version **compatible avec le plugin**. Si votre Fallen Kingdom est en `1.8.9`, alors la syntaxe sera `1.8.9`. Il n'y a pas plus compliquer.
+Pour configurer la version du jeu, ajoutez la réaction "⛏️". Le bot attend une version **compatible avec le plugin**. Si votre Fallen Kingdom est en `1.8.9`, alors renseignez `1.8.9`.
 
 #### Les versions crackées
 

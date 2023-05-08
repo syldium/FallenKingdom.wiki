@@ -74,4 +74,3 @@ Tu as d'autres questions ?
 - [Commandes du plugin](https://github.com/Etrenak/FallenKingdom/wiki/Commandes-du-plugin)
 - [Fonctionnalités avancées](https://github.com/Etrenak/FallenKingdom/wiki/Fonctionnalit%C3%A9s-avanc%C3%A9es)
 - [Personnaliser son scoreboard](https://github.com/Etrenak/FallenKingdom/wiki/Personnaliser-son-scoreboard)
-- [FallenBot](https://github.com/Etrenak/FallenKingdom/wiki/FallenBot)

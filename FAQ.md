@@ -42,58 +42,51 @@ Le plugin prend en charge la plupart des couleurs de Minecraft.
 - Dans le scoreboard, tous les codes couleurs sont supportés ([Liste complète](https://minecraft.tools/fr/color-code.php) - remplacer le caractère `§` par `&` dans le chat).
 - À partir de la **1.16**, toutes les couleurs d'équipe au format RGB (hexadécimal) (exemple : `#a7375f`) sont supportées.
 
-### Comment faire en sorte que seules les personnes OP du serveur puissent utiliser les commandes liées au plugin ? :thinking:
+### Comment déplacer les messages d'entrée/sortie de base en dehors du chat ? :thinking:
 
-> Depuis la version **2.22.7** du plugin, la configuration par défaut vérifie les permissions. Les étapes qui suivent ne sont plus nécessaires.
-
-Pour cela, il suffit d'activer la vérification des permissions avec `enable-permissions: true` dans le fichier `./plugins/FallenKingdom/config.yml`.  
-Plus précisément, les permissions sont :
-- `fallenkingdom.player` pour les commandes de joueurs (`default: true`)
-- `fallenkingdom.admin` pour celles qui éditent la partie (`default: op`)
-
-Aperçu du fichier après la manipulation (on a remplacé la valeur `false` en `true` dans la ligne 2) :
+La plupart des messages affichés par le plugin sont modifiables, et leur [emplacement](https://github.com/syldium/FallenKingdom/wiki/Affichage) peut, selon les cas, être changé.
+C'est le cas des messages d'entrée/sortie de base et de salle des coffres.
+Pour les déplacer vers la barre d'action, désactiver premièrement leur apparition dans le chat en éditant le fichier `plugin/FallenKingdom/display.yml` :
 
 ```yml
-#Activer ou non la vérification des permissions lorsqu'une commande est exécutée
-enable-permissions: true
-
-#Activer ou non le support des .mcfunction personnalisées (à partir de la 1.12)
-enable-mcfunction-support: false
-
-#Fichier de langue chargé
-lang: "unknown"
-
-# Choisir si le plugin s'active seulement dans certains mondes
-world-check: false
-# Mondes affectés par le plugin
-affected-worlds:
-  - world
-  - world_nether
-  - world_the_end
+  # ...
+  notification:
+    region-change: dummy # Remplacer depuis "chat"
 ```
+
+Puis, dans ce même fichier `display.yml`, définissez un texte à afficher dans la barre d'action. Dans cet exemple, nous affichons le message de changement de base :
+
+```yml
+  # À insérer, sauf si déjà présent
+  actionbar: '{REGION_CHANGE}'
+```
+
+Pour afficher davantage d'informations, consultez la [page dédiée à l'affichage](https://github.com/syldium/FallenKingdom/wiki/Affichage).
 
 ### Comment retirer définitivement les tips ? :thinking:
 
 **Sachez qu'avant tout, les `tips` sont automatiquement désactivés au lancement de la partie !**
-Pour les désactiver, il faut les retirer de votre fichier de traduction : `./plugins/FallenKingdom/locales/fr.properties`.
+Pour les désactiver, il faut les retirer de votre fichier de traduction : `plugins/FallenKingdom/locales/messages_fr.properties`.
 
-Aperçu des lignes 330 à 343 (lignes où sont présents les `tips`) du fichier de traduction `fr.properties` :
+Aperçu des lignes 435 à 450 (lignes où sont présents les `tips`) du fichier de traduction `messages_fr.properties` :
 
 ```properties
-tip.bug=Un problème ? Alertez ľéquipe de développement !
+tip.bug=Un problème ? Alertez l'équipe de développement !
 tip.chargedCreepers=Gérer les creepers chargés qui donnent de la &cTNT&b !
-tip.dayDuration=Changer la durée ďun jour !
+tip.dayDuration=Changer la durée d'un jour !
 tip.disabledPotions=Désactivez certaines potions de la partie !
 tip.discord=Notre discord : &e&lhttps://discord.gg/NwqFNa6 &b!
-tip.doPauseAfterDay=Mettre en pause à la fin de la journée !
+tip.autoPause=Programmer des pauses automatiques !
 tip.lockedChest=Créez des coffres à crocheter !
 tip.placeBlockInCave=Pour poser des blocs en caverne !
 tip.restore=À utiliser après une pause !
 tip.scoreboardEdit=Modifier le scoreboard à votre guise !
 tip.starterInv=Personnalisez le stuff de départ !
-tip.tabCompletion=Faites &l[tab] &ben écrivant votre commande, elle s`écrira toute seule &b!
+tip.tabCompletion=Faites &l[tab] &ben écrivant votre commande, elle s'écrira toute seule &b!
 tip.tntJump=Empêcher les tours en &cTNT&b !
 tip.waterNextToBase=Les seaux ne peuvent être posés contre une muraille adverse !
+tip.chestLock=Verrouille un coffre à crocheter jusqu'à l'obtention d'un progrès !
+tip.fkAdvertisements=Faites la publicité de &b&lvotre &bFallen Kingdom sur notre serveur Discord !
 ```
 
 En retirant, les lignes ci-dessus __**(seulement ce qu'il y a après les `=`)**__ de votre fichier de traduction (sans oublier d'enregistrer les modifications) puis en redémarrant votre serveur, les `tips` n’apparaîtront plus !

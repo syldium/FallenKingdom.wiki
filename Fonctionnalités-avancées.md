@@ -1,12 +1,15 @@
 Le plugin Fallen Kingdom possède une liste de fonctionnalités avancées décrites ci-dessous.
 
-## Commande OP only
+## Détails des permissions
 
-Pour cela il suffit d'activer la vérification des permissions avec `enable-permissions: true` dans le fichier `./plugins/FallenKingdom/config.yml`.
-Plus précisément, les permissions sont :
+Le plugin Fallen Kingdom utilise deux nœuds principaux de permissions pour les commandes :
 
 -   `fallenkingdom.player` pour les commandes de joueurs (`default: true`)
 -   `fallenkingdom.admin` pour celles qui éditent la partie (`default: op`)
+
+Ces deux permissions devraient être suffisantes pour la plupart des parties.
+Si vous avez besoin de plus de contrôle, vous pouvez utiliser des plugins de permissions comme LuckPerms et utiliser les nœuds de permissions spécifiques à chaque commande.
+Le fichier de [https://github.com/syldium/FallenKingdom/blob/master/resources/plugin.yml](`plugin.yml`) décrit toutes les permissions vérifiées par le plugin.
 
 ## Activer le plugin seulement dans certains mondes
 

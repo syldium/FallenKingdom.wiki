@@ -18,7 +18,7 @@ Si vous ne souhaitez pas de muraille, faites attention à garder les mains vides
 Placez-vous maintenant au centre de la base et effectuez la commande `/fk team setBase <équipe> <rayon>`. 
 
 Vous pouvez modifier la position autant de fois que vous voulez en utilisant cette commande à chaque fois.
-> :warning: Modifier la position d'une base **ne supprime aucun bloc** [En savoir plus](#)
+> :warning: Modifier la position d'une base **ne supprime aucun bloc**
 
 ### Les règles principales
 Ce plugin permet de configurer beaucoup d'options que l'on appellera règles, dont les principales sont présentées ci-dessous.
@@ -39,9 +39,13 @@ Utilisez la commande `/fk rules netherCap <jour>`. Le nether sera ouvert dès le
 #### Ouverture de l'end
 Utilisez la commande `/fk rules endCap <jour>`. L'End sera ouvert dès le matin du jour indiqué.
 
-### Détection des salles des coffres
-Par défaut, le plugin détecte automatiquement les salles des coffres de chacune des équipes au cours de la partie. Lorsque toute une équipe se trouve dans une salle des coffres, elle en commence la capture. [En savoir plus](#)
-Pour désactiver cette fonctionnalité, utilisez la commande `/fk team chestsRoom enabled false`
+### Détection du nexus des bases
+Par défaut, le plugin détecte automatiquement la pose de coffres dans une base afin de délimiter les salles des coffres de chacune des équipes au cours de la partie. Lorsque toute une équipe se trouve dans une salle des coffres, elle en commence la capture.
+
+Vous pouvez choisir d'utiliser à la place un système de cœur de base que les ennemis doivent frapper pour capturer la base. Pour choisir cette option, placez un crystal dans chaque base en exécutant à chaque fois la commande `/fk team chestsRoom spawn <équipe>`.
+
+Pour désactiver complétement la gestion de la salle des coffres, utilisez la commande `/fk team chestsRoom enabled false`
+
 ### Inventaire de départ
 Si vous le souhaitez, vous pouvez définir un inventaire de départ pour tous les joueurs lorsque la partie commence. Pour cela organisez votre inventaire actuel comme celui que vous voulez donner à chaque joueur en début de partie, puis effectuez la commande `/fk game starterInv save`
 > :information_source:  En cas d'erreur, vous pouvez revenir un inventaire en arrière avec la commande `/fk game starterInv undo`

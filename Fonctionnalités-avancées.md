@@ -9,7 +9,7 @@ Le plugin Fallen Kingdom utilise deux nœuds principaux de permissions pour les 
 
 Ces deux permissions devraient être suffisantes pour la plupart des parties.
 Si vous avez besoin de plus de contrôle, vous pouvez utiliser des plugins de permissions comme LuckPerms et utiliser les nœuds de permissions spécifiques à chaque commande.
-Le fichier de [https://github.com/syldium/FallenKingdom/blob/master/resources/plugin.yml](`plugin.yml`) décrit toutes les permissions vérifiées par le plugin.
+Le fichier de [`plugin.yml`](https://github.com/syldium/FallenKingdom/blob/master/resources/plugin.yml) décrit toutes les permissions vérifiées par le plugin.
 
 ## Activer le plugin seulement dans certains mondes
 
@@ -36,7 +36,7 @@ affected-worlds:
 
 > ⚠️ Le plugin ne permet pas de créer des dimensions personnalisées : seulement de s'activer ou non dans certains mondes.
 
-> Le plugin est aussi compatible avec les [dimensions personnalisées avec datapack](https://syldium.github.io/worldgen/) depuis Minecraft `1.16.2`.
+> Le plugin est aussi compatible avec les [dimensions personnalisées avec datapack](https://worldgen.syldium.dev) depuis Minecraft `1.16.2`.
 
 ## Déclencher des .mcfunction
 

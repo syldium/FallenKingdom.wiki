@@ -1,7 +1,7 @@
 > Dans les définitions de commande, lorsque le nom est entouré de chevrons (`<>`), c’est un argument obligatoire qu’il faut nécessairement compléter. Lorsqu’il s’agit de crochets (`[]`), c’est un argument optionnel.
 
 ### `/fk rules list`
-Cette commande affiche la liste des règles tel quelles sont actuellement définies.
+Cette commande affiche la liste des règles telles qu'elles sont actuellement définies.
 
 Les caps
 --------
@@ -22,6 +22,11 @@ Cette règle contient la liste de blocs que les joueurs pourront placer à l’e
 Usage : `/fk rules allowBlock [nom]`  
 Par défaut : feu, pancartes, torches, torches de redstone
 > :warning: Le bloc de TNT n’a pas besoin d’être ajouté à cette liste ! Il sera autorisé à partir du jour du *tntCap*. Les vérifications à propos du bloc de TNT sont prioritaires à *allowBlock* dans l’exécution et l’ignoreront.
+
+### AutoPause
+La partie se met automatiquement en pause après certains évènements, jour passé et capture d'une salle des coffres, si cette règle est active. La partie peut être relancée comme après une pause normale, avec `/fk game resume`.  
+Usage : `/fk rules autoPause <afterDay|afterCapture> <true|false>`
+Par défaut : `/fk rules autoPause afterDay false` et `/fk rules autoPause afterCapture false`
 
 ### BucketAssault
 Les assauts en récupérant/plaçant des sources d'eau ou de lave sont possibles lorsque cette règle est active. La neige poudreuse compte comme un bloc et non comme un liquide bien que dans un seau.  
@@ -68,10 +73,6 @@ Usage : `/fk rules denyBlock [nom]`
 ### DisabledPotions
 Par défaut, toutes les potions du jeu sont autorisés. Vous pouvez désactiver certaines potions, selon leur type et leur niveau, en cliquant sur les potions dans l’interface qui s’affiche juste après avoir exécuté la commande. Toute potion interdite sera empêchée d’être fabriquée et lancée.  
 Usage : `/fk rules disabledPotions`
-
-### DoPauseAfterDay
-La partie se mettre automatiquement en pause après chaque jour si cette règle est active. La partie peut être relancée comme après une pause normale, avec `/fk game resume`.  
-Usage : `/fk rules doPauseAfterDay <true|false>`
 
 ### EnderpearlAssault
 Lorsque sa valeur est à *false*, cette règle empêchera d’entrer dans une base ennemie en se téléportant avec une *ender pearl* ou un chorus. Les entrées dans les bases par les portails du Nether et les téléportations si le joueur est déjà dans la base restent autorisées. Un joueur pourra toujours entrer dans sa propre base en se téléportant.  

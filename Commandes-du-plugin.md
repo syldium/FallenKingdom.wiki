@@ -1,4 +1,4 @@
-Cette page du wiki répertorie la quasi totalité des commandes du plugin !
+Cette page du wiki répertorie la quasi-totalité des commandes du plugin !
 
 
 ### Équipes
@@ -22,7 +22,7 @@ __➥ A/D = "Active ou désactive"__
 __➥ La *blocklist* est la liste de blocs qui peuvent être posés en dehors de sa base et dans les bases adverses.__
 
 - `/fk rules DeepPause` ----------- A/D La pause profonde (Arrêt des mobs, etc...).
-- `/fk rules DoPauseAfterDay` ----- A/D Pause à la fin de chaque jour.
+- `/fk rules AutoPause` ----------- A/D Pause à la fin de chaque jour et/ou capture de base.
 - `/fk rules EternalDay` ---------- A/D La nuit.
 - `/fk rules FriendlyFire` -------- A/D Le pvp entre coéquipiers.
 - `/fk rules RespawnAtHome` ------- A/D Si le joueur n'a pas de lit, true=respawn dans sa base, false=respawn au spawn du monde.

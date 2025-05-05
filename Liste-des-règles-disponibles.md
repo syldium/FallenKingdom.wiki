@@ -28,6 +28,11 @@ La partie se met automatiquement en pause après certains évènements, jour pas
 Usage : `/fk rules autoPause <afterDay|afterCapture> <true|false>`
 Par défaut : `/fk rules autoPause afterDay false` et `/fk rules autoPause afterCapture false`
 
+### BlastProofBase
+Cette règle autorise l'utilisation de blocs invulnérables aux explosions pour la construction de la base. Pour l'instant, cette règle ne concerne que les blocs contenant de l'eau, comme les escaliers en 1.13+.  
+Usage : `/fk rules blastProofBase <true|false>`  
+Par défaut : `/fk rules blastProofBase false`
+
 ### BucketAssault
 Les assauts en récupérant/plaçant des sources d'eau ou de lave sont possibles lorsque cette règle est active. La neige poudreuse compte comme un bloc et non comme un liquide bien que dans un seau.  
 Usage : `/fk rules bucketAssault <true|false>`  
@@ -100,11 +105,21 @@ Usage : `/fk rules healthBelowName <true|false>`
 Par défaut : `/fk rules healthBelowName true`
 > Note : Si un joueur n’a reçu aucun dégât, il sera affiché “0”. Il s’agit d’un bug de Minecraft qui a besoin d’initialiser la valeur.
 
+### NetherAssault
+À `true`, cette règle autorise l'entrée de joueurs par des portails du Nether dans les bases ennemies. À `false`, la règle l'interdit en empêchant le lien des portails depuis le Nether vers des bases ennemies situées dans le monde normal. Les joueurs sont également empêchés d'emprunter des portails qui mènent à une base qui n'est pas la leur.  
+Usage : `/fk rules netherAssault <true|false>`  
+Par défaut : `/fk rules netherAssault false`
+
 ### PlaceBlockInCave
 En plus de la règle *allowBlock* qui autorise la pose de certains blocs en dehors de sa base, cette règle autorise de poser tous les blocs sauf celui de TNT si le joueur se situe en caverne. Le plugin détecte si le joueur est en caverne lorsqu’il a au minimum le nombre défini de blocs appartenant aux cavernes* au-dessus de lui.  
 Usage : `/fk rules placeBlockInCave <true|false> [nombre minimum de blocs appartenant aux grottes]`  
 Par défaut : `/fk rules placeBlockInCave false 3`
 > *roche, andésite, diorite, granite
+
+### PrivateChests
+Cette règle lorsqu'elle est active permet d'empêcher les joueurs d'ouvrir les coffres situés dans les bases ennemies.  
+Usage : `/fk rules privateChests <true|false>`  
+Par défaut : `/fk rules privateChests false`
 
 ### RespawnAtHome
 Lorsque cette règle est active et que le joueur n’a pas de point de réapparition défini, il réapparaitra dans sa base. Sinon, le plugin n’influencera pas sur le choix de ce point.  

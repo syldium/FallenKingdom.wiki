@@ -13,6 +13,7 @@
 - [Configurez votre FK rapidement](https://github.com/syldium/FallenKingdom/wiki/Configurer-son-FK-rapidement)
 - [Gérez de la partie](https://github.com/syldium/FallenKingdom/wiki/Gestion-de-la-partie)
 - [Modifiez l'affichage](https://github.com/syldium/FallenKingdom/wiki/Affichage)
+- [Comportements automatisables](https://github.com/syldium/FallenKingdom/wiki/Automatisation)
 - [Règles du plugin](https://github.com/syldium/FallenKingdom/wiki/Liste-des-r%C3%A8gles-disponibles)
 - [Commandes du plugin](https://github.com/syldium/FallenKingdom/wiki/Commandes-du-plugin)
 - [Fonctionnalités avancées du plugin](https://github.com/syldium/FallenKingdom/wiki/Fonctionnalit%C3%A9s-avanc%C3%A9es)

@@ -5,7 +5,7 @@ Voici la présentation du plugin **FallenKingdom** développé par *Etrenak*, *f
 
 Ce plugin est un plugin FK, autrement dit un plugin pour faire des FallenKingdoms. Un jeu qui a été inventé par *Zelvac* mais a été popularisé principalement grâce à *Siphano* et à *Frigiel* au cours de ces dernières années.
 
-Le plugin supporte toutes les versions de Minecraft __Java Édition__ de la `1.8.3` à la `1.21.7`, il est néanmoins conseillé d'utiliser la dernière version de Minecraft, ainsi que [PaperMC](https://papermc.io/), pour avoir accès à de nombreuses fonctionnalités et optimisations en plus !
+Le plugin supporte toutes les versions de Minecraft __Java Édition__ de la `1.8.3` à la `1.21.8`, il est néanmoins conseillé d'utiliser la dernière version de Minecraft, ainsi que [PaperMC](https://papermc.io/), pour avoir accès à de nombreuses fonctionnalités et optimisations en plus !
 
 **Langues disponibles  :**
 - :fr: Français

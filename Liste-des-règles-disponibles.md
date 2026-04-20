@@ -82,7 +82,7 @@ Usage : `/fk rules disabledPotions`
 ### EnderpearlAssault
 Lorsque sa valeur est à *false*, cette règle empêchera d’entrer dans une base ennemie en se téléportant avec une *ender pearl* ou un chorus. Les entrées dans les bases par les portails du Nether et les téléportations si le joueur est déjà dans la base restent autorisées. Un joueur pourra toujours entrer dans sa propre base en se téléportant.  
 Usage : `/fk rules enderpearlAssault <true|false>`  
-Par défaut : `/fk rules enderpearlAssault true`
+Par défaut : `/fk rules enderpearlAssault false`
 
 ### EternalDay
 Une journée dans Minecraft suit un cycle jour-nuit, Soleil-Lune. Grâce à cette règle, vous pouvez garder en continu le soleil.  
